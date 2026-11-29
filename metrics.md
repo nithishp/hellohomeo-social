@@ -1,33 +1,33 @@
 # Metrics
 
 ## This week's read
-_Updated Sun 2026-11-22 · window 2026-10-25 to 2026-11-21 (4 weeks; posts in the table below plus Buffer's latest per-post stats for 11-15 to 11-21) · carousels from 11-16 to 11-20 are 2–6 days old, and the 11-21 reel has no stats yet._
+_Updated Sun 2026-11-29 · window 2026-11-01 to 2026-11-28 (4 weeks; table rows plus Buffer's latest per-post stats, refreshed 2026-11-29, for 11-22 to 11-28) · the 11-27 carousel is 2 days old and the 11-28 reel 1 day old._
 
-**Follows:** Buffer still shows 0 follows for every carousel in the window and gives no figure for reels or stories, so follows per post still can't be ranked. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6aea2fa281bf336f27206cae, 6af7dbb6bb36d00909e6a217 and 6b011579d9cbb430a118d079, and for stories 6aefee1b229bf05daf8afc53 and 6af9289eb9a106584c85a16c.
+**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6aea2fa281bf336f27206cae, 6af7dbb6bb36d00909e6a217, 6b011579d9cbb430a118d079 and 6b0a4f4170e80ae8f1cd0cd2, and for stories 6aefee1b229bf05daf8afc53, 6af9289eb9a106584c85a16c and 6b0262d6846b0ee90758a6cc.
 
 **By type (per post):**
 | type | posts | reach | likes | saves | shares | follows |
 |---|---|---|---|---|---|---|
-| reel (routine) | 2 with stats (11-04, 11-14) | 214 | 9.5 | 5.5 | 4.5 | — |
-| carousel | 16 | 41 | 6.3 | 2.3 | 2.1 | 0 |
-| story | 17 (11-21 excluded, still partial) | 29 | 0.6 | n/a | n/a | — |
+| reel (routine) | 3 mature (11-04, 11-14, 11-21); 11-28 at 1 day excluded | 163 | 9.3 | 4.3 | 3.0 | — |
+| carousel | 14 | 35 | 5.7 | 2.2 | 1.6 | 0 |
+| story | 24 (11-04 to 11-27) | 29 | 0.7 | n/a | n/a | — |
 
 **Carousels by series since the new calendar (11-04 onward):**
 | series | posts | reach | saves | shares |
 |---|---|---|---|---|
-| Practice & Compliance | 2 (DPDP 68; rates display 12) | 40 | 2.0 | 1.5 |
-| Clinic in Action | 3 (stock check 67; follow-ups 14; prescriptions 10) | 30 | 1.3 | 1.0 |
-| Clinical Reference | 3 (Lycopodium quiz 23; one-sided cases 20; Hepar vs Silicea 19) | 21 | 1.7 | 0.3 |
-Every series has 3 or fewer posts, so this ranks nothing yet.
+| Practice & Compliance | 3 (DPDP 68; rates display 13; expired medicines 19) | 33 | 1.7 | 1.7 |
+| Clinic in Action | 4 (stock check 67; follow-ups 14; prescriptions 18; lab reports 11 at 2 days) | 28 | 1.3 | 1.0 |
+| Clinical Reference | 4 (Lycopodium quiz 23; one-sided cases 20; Hepar vs Silicea 26; trituration 17) | 22 | 1.8 | 0.8 |
+Each series now has 3+ posts, but the averages are driven by two early posts (DPDP 68, stock check 67). Since 11-13 every carousel, in every series, has reached 11–26. Clinical Reference keeps the best saves per reach (8%); Practice & Compliance gets the most shares.
 
-**Stories by type:** teasers 10 posts, 29 reach; sourced tips 3 posts, 31; this-or-that 2 posts, 27; product moments 2 posts, 30. Flat across types.
+**Stories by type:** teasers 14 posts, 29 reach; sourced tips 4, 30; this-or-that 3, 27; product moments 3, 28. Flat, so story type doesn't move reach.
 
-**Best:** reel 11-04, repertory → prescription (reach 216), then reel 11-14, Scribe case sheet (211, 6 saves). Best carousel: "Why succussion, not just dilution" (10-27, reach 82, 5 shares).
-**Worst:** "Sulph 30, TDS" prescription carousel (11-20, reach 10 at 2 days) and the Clinical Establishments rates-display carousel (11-16, reach 12 at 6 days).
+**Best:** reel 11-04, repertory → prescription (reach 216), then reel 11-14, Scribe case sheet (213, 6 saves). Best carousel in window: "Six editions of the Organon" (11-01, reach 77, 5 saves).
+**Worst:** lab-reports carousel (11-27, reach 11 at 2 days) and clinic rates-display carousel (11-16, reach 13).
 
-**Watch, the main signal this week:** feed carousel reach has fallen hard. The last 5 carousels reached 20, 14, 12, 19 and 10, against 52–82 for most carousels in late October and early November. The fall hits every series, so it isn't a topic problem. Over the same weeks stories held at about 29 and reels at about 210, so the account still reaches people. Carousels just aren't being pushed beyond existing followers.
+**Watch, the main signal this week:** the carousel drop held. Seven carousels in a row (11-13 to 11-27) reached 11–26, against 52–82 before 11-04. Reels have now started to slip too: 11-21 reached 60 after 8 days, against about 215 for the first two. Stories held at about 29, so the core audience still sees the account; non-followers aren't being shown the feed posts. One good sign: the 11-28 reel held viewers for 6.3 s on average, almost double the 3.0–3.4 s of the earlier reels. Its first frame showed the product acting at once.
 
-**Do more of:** reels. They reach about 5× what a carousel does and bring the most saves and shares. For carousels, the old Pharmacy 101 and remedy-pair posts drew the most saves; bring that pharmacy/label-decoder angle back into Clinical Reference. Recheck the carousel drop on 11-29 before changing the calendar.
+**Do more of:** keep the weekly reel, opening on the product acting in frame 1 (the 11-28 style), and check its reach next Sunday. In carousels, lean Clinical Reference toward pharmacy and label-decoder topics (best saves) and Practice & Compliance toward rules that clinics share. Don't change the calendar on one more week of low reach. If 11-30 to 12-04 carousels also stay under 30, test a sharper slide-1 hook (one bold question, no subtitle).
 
 Website clicks are measured only by UTM links in Google Analytics. Instagram "profile link taps" are not website clicks.
 
@@ -57,10 +57,10 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-12 | story | Sourced tip (a) | One single, simple medicine at a time (Organon §273) | 6af535953d8c751bfd11c844 | 2026-11-12-tip-organon-273 | 34 | 4 | 0 | — | — | — | — |
 | 2026-11-13 | carousel | Clinic in Action | Follow-ups: book before they leave | 6af685f9fb90ccefdd17ea9a | 2026-11-13-follow-ups-book-before-they-leave | 14 | 3 | 0 | 0 | 0 | 0 | — |
 | 2026-11-13 | story | Carousel teaser | Follow-ups teaser | 6af685fb5ec1c9d5be58e46f | 2026-11-13-follow-ups-book-before-they-leave | 20 | 0 | 0 | — | — | — | — |
-| 2026-11-14 | reel | Reel: Scribe AI case sheet | The case sheet writes itself (avg watch 3.0 s of 30 s; 289 views) | 6af7dbb6bb36d00909e6a217 | 2026-11-14-scribe-case-sheet | 211 | 8 | 0 | 6 | 4 | — | — |
+| 2026-11-14 | reel | Reel: Scribe AI case sheet | The case sheet writes itself (avg watch 3.0 s of 30 s; 297 views) | 6af7dbb6bb36d00909e6a217 | 2026-11-14-scribe-case-sheet | 213 | 9 | 0 | 6 | 4 | — | — |
 | 2026-11-14 | story | Reel teaser | Scribe reel teaser | 6af7dbbb4b28296eb1324c81 | 2026-11-14-scribe-case-sheet | 20 | 0 | 0 | — | — | — | — |
 | 2026-11-15 | story | This or that (b) | After a fall: Arnica or Hypericum? | 6af9289eb9a106584c85a16c | 2026-11-15-this-or-that-arnica | 23 | 1 | 0 | — | — | — | — |
-| 2026-11-16 | carousel | Practice & Compliance | Clinic rates display (CE Act 2010) | 6afa7b7ba869c35e5bb5b030 | 2026-11-16-clinic-rates-display | 12 | 2 | 0 | 0 | 0 | 0 | — |
+| 2026-11-16 | carousel | Practice & Compliance | Clinic rates display (CE Act 2010) | 6afa7b7ba869c35e5bb5b030 | 2026-11-16-clinic-rates-display | 13 | 3 | 0 | 0 | 0 | 0 | — |
 | 2026-11-16 | story | Carousel teaser | Clinic rates-display teaser | 6afa7b7fff465c57dace5801 | 2026-11-16-clinic-rates-display | 27 | 0 | 0 | — | — | — | — |
 | 2026-11-17 | story | Product moment (c) | Vita AI compares Nux vomica vs Lycopodium | 6afbcb9ddf36f4d82566b407 | 2026-11-17-vita-compare | 28 | 0 | 0 | — | — | — | — |
 | 2026-11-18 | carousel | Clinical Reference | Hepar sulph vs Silicea | 6afd1d6093fa11d37d03db54 | 2026-11-18-hepar-sulph-vs-silicea | 26 | 6 | 1 | 1 | 0 | 0 | — |
@@ -68,5 +68,6 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-19 | story | Sourced tip (a) | Let them talk; write their exact words (Organon §84) | 6afe6e9bf6b6aa0cd49b3d23 | 2026-11-19-tip-organon-84 | 33 | 0 | 0 | — | — | — | — |
 | 2026-11-20 | carousel | Clinic in Action | Prescriptions in five parts | 6affc085738ce4635f831f5b | 2026-11-20-prescription-five-parts | 18 | 6 | 0 | 1 | 1 | 0 | — |
 | 2026-11-20 | story | Carousel teaser | Prescription five-parts teaser | 6affc089ca85ebefb0f2767d | 2026-11-20-prescription-five-parts | 32 | 0 | 0 | — | — | — | — |
-| 2026-11-21 | reel | Reel: follow-ups & reminders | Book once. Reminders go out. (avg watch 3.4 s of 30 s; 88 views) | 6b011579d9cbb430a118d079 | 2026-11-21-follow-ups-reminders | 59 | 7 | 0 | 2 | 0 | — | — |
+| 2026-11-21 | reel | Reel: follow-ups & reminders | Book once. Reminders go out. (avg watch 3.4 s of 30 s; 89 views) | 6b011579d9cbb430a118d079 | 2026-11-21-follow-ups-reminders | 60 | 8 | 0 | 2 | 0 | — | — |
 | 2026-11-21 | story | Reel teaser | Follow-ups reel teaser | 6b01157d5e993799d84d1f36 | 2026-11-21-follow-ups-reminders | 27 | 2 | 0 | — | — | — | — |
+| 2026-11-22 | story | This or that (b) | Dry mouth without thirst: Bryonia or Pulsatilla? | 6b0262d6846b0ee90758a6cc | 2026-11-22-this-or-that-thirstless | 28 | 1 | 0 | — | — | — | — |

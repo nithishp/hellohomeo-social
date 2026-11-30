@@ -71,3 +71,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-21 | reel | Reel: follow-ups & reminders | Book once. Reminders go out. (avg watch 3.4 s of 30 s; 89 views) | 6b011579d9cbb430a118d079 | 2026-11-21-follow-ups-reminders | 60 | 8 | 0 | 2 | 0 | — | — |
 | 2026-11-21 | story | Reel teaser | Follow-ups reel teaser | 6b01157d5e993799d84d1f36 | 2026-11-21-follow-ups-reminders | 27 | 2 | 0 | — | — | — | — |
 | 2026-11-22 | story | This or that (b) | Dry mouth without thirst: Bryonia or Pulsatilla? | 6b0262d6846b0ee90758a6cc | 2026-11-22-this-or-that-thirstless | 28 | 1 | 0 | — | — | — | — |
+| 2026-11-23 | carousel | Practice & Compliance | Expired medicines: which bin? (BMW Rules 2016) | 6b03b513c72676f5e981e6c4 | 2026-11-23-expired-medicines-yellow-bag | 19 | 5 | 0 | 1 | 2 | 0 | — |
+| 2026-11-23 | story | Carousel teaser | Expired-medicines teaser | 6b03b517a6de38de9eb6d48d | 2026-11-23-expired-medicines-yellow-bag | 24 | 1 | 0 | — | — | — | — |

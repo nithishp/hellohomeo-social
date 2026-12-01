@@ -73,3 +73,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-22 | story | This or that (b) | Dry mouth without thirst: Bryonia or Pulsatilla? | 6b0262d6846b0ee90758a6cc | 2026-11-22-this-or-that-thirstless | 28 | 1 | 0 | — | — | — | — |
 | 2026-11-23 | carousel | Practice & Compliance | Expired medicines: which bin? (BMW Rules 2016) | 6b03b513c72676f5e981e6c4 | 2026-11-23-expired-medicines-yellow-bag | 19 | 5 | 0 | 1 | 2 | 0 | — |
 | 2026-11-23 | story | Carousel teaser | Expired-medicines teaser | 6b03b517a6de38de9eb6d48d | 2026-11-23-expired-medicines-yellow-bag | 24 | 1 | 0 | — | — | — | — |
+| 2026-11-24 | story | Product moment (c) | Quick Bill: walk-in patient billed in one screen | 6b0506246734c08a26ab737c | 2026-11-24-quick-bill | 25 | 1 | 0 | — | — | — | — |

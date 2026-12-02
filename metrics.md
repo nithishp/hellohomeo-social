@@ -74,3 +74,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-23 | carousel | Practice & Compliance | Expired medicines: which bin? (BMW Rules 2016) | 6b03b513c72676f5e981e6c4 | 2026-11-23-expired-medicines-yellow-bag | 19 | 5 | 0 | 1 | 2 | 0 | — |
 | 2026-11-23 | story | Carousel teaser | Expired-medicines teaser | 6b03b517a6de38de9eb6d48d | 2026-11-23-expired-medicines-yellow-bag | 24 | 1 | 0 | — | — | — | — |
 | 2026-11-24 | story | Product moment (c) | Quick Bill: walk-in patient billed in one screen | 6b0506246734c08a26ab737c | 2026-11-24-quick-bill | 25 | 1 | 0 | — | — | — | — |
+| 2026-11-25 | carousel | Clinical Reference | Trituration: Silicea 30C | 6b0657b85d949f6c2a6d6e79 | 2026-11-25-trituration-silicea-30c | 18 | 4 | 0 | 2 | 1 | 0 | — |
+| 2026-11-25 | story | Carousel teaser | Trituration teaser | 6b0657ba5d949f6c2a6d6ed9 | 2026-11-25-trituration-silicea-30c | 27 | 1 | 0 | — | — | — | — |

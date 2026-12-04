@@ -77,3 +77,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-25 | carousel | Clinical Reference | Trituration: Silicea 30C | 6b0657b85d949f6c2a6d6e79 | 2026-11-25-trituration-silicea-30c | 18 | 4 | 0 | 2 | 1 | 0 | — |
 | 2026-11-25 | story | Carousel teaser | Trituration teaser | 6b0657ba5d949f6c2a6d6ed9 | 2026-11-25-trituration-silicea-30c | 27 | 1 | 0 | — | — | — | — |
 | 2026-11-26 | story | Sourced tip (a) | At follow-up, reuse the first-visit list (Organon §104) | 6b07a8f0b8e2338b8588529d | 2026-11-26-tip-organon-104 | 29 | 1 | 0 | — | — | — | — |
+| 2026-11-27 | carousel | Clinic in Action | Lab reports: close the loop | 6b08fabb062ed764a8ddb3f2 | 2026-11-27-lab-reports-close-the-loop | 15 | 3 | 0 | 0 | 0 | 0 | — |
+| 2026-11-27 | story | Carousel teaser | Lab-reports teaser | 6b08fabd1fd46e62e70c4b11 | 2026-11-27-lab-reports-close-the-loop | 35 | 0 | 0 | — | — | — | — |

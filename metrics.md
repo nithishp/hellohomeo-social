@@ -79,3 +79,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-26 | story | Sourced tip (a) | At follow-up, reuse the first-visit list (Organon §104) | 6b07a8f0b8e2338b8588529d | 2026-11-26-tip-organon-104 | 29 | 1 | 0 | — | — | — | — |
 | 2026-11-27 | carousel | Clinic in Action | Lab reports: close the loop | 6b08fabb062ed764a8ddb3f2 | 2026-11-27-lab-reports-close-the-loop | 15 | 3 | 0 | 0 | 0 | 0 | — |
 | 2026-11-27 | story | Carousel teaser | Lab-reports teaser | 6b08fabd1fd46e62e70c4b11 | 2026-11-27-lab-reports-close-the-loop | 35 | 0 | 0 | — | — | — | — |
+| 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 5.9 s of 30 s; 38 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 22 | 3 | 0 | 0 | 0 | — | — |
+| 2026-11-28 | story | Reel teaser | Dispense-bill-stock reel teaser | 6b0a4f442a2e4f66caf87b0a | 2026-11-28-dispense-bill-stock | 29 | 1 | 0 | — | — | — | — |

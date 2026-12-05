@@ -1,0 +1,35 @@
+1
+00:00:00,050 --> 00:00:01,600
+Your whole clinic day.
+
+2
+00:00:01,620 --> 00:00:02,250
+One app.
+
+3
+00:00:02,750 --> 00:00:06,950
+Case files, registers, a bill book… all day, by hand.
+
+4
+00:00:07,200 --> 00:00:10,550
+In HelloHomeo, today's patients are lined up for you.
+
+5
+00:00:11,600 --> 00:00:14,400
+Search the repertory without leaving the consultation.
+
+6
+00:00:15,500 --> 00:00:19,000
+The pharmacy, the bill, the follow-up… from the same visit.
+
+7
+00:00:19,300 --> 00:00:20,900
+Awaiting you: zero.
+
+8
+00:00:22,200 --> 00:00:23,400
+Home on time.
+
+9
+00:00:25,350 --> 00:00:28,900
+Try it free for 30 days at hellohomeo.in

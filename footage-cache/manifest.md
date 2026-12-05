@@ -16,3 +16,8 @@ Note: 2026-11-14 captures show only the app's built-in scripted Scribe demo (fic
 | 2026-11-21/followup-toast.png | Toast "Follow-up scheduled - patient notified 🎉" (follow-up POST was stubbed; nothing booked) | 2026-11-21 |
 | 2026-11-21/doctor-appointments.png | Doctor portal → My appointments (96 total; Follow-up/Chronic tags, Pending status); names and phones pseudonymised | 2026-11-21 |
 Note: 2026-11-21 roster came from /api/doctor/appointments (admin roster returns 401 for the doctor). The full consultation page was NOT cached: it shows a street address that is not in the roster.
+| 2026-12-05/doctor-dashboard.png | Doctor portal dashboard (Dr. Doctor demo account): Today's consultations / Completed today / Awaiting you / Patients tiles, Doctor Quickstart 2/5 | 2026-12-05 |
+| 2026-12-05/doctor-appointments.png | Doctor portal → My appointments (96 total; Chronic/Follow-up tags, Pending, Start buttons); names and phones pseudonymised | 2026-12-05 |
+| 2026-12-05/repertory-results-anxiety-health.png | Repertory Search "anxiety about health": Results (3), MIND - ANXIETY - health; about (see also …), cropped to the main panel | 2026-12-05 |
+| 2026-12-05/vita-ars-vs-phos-anxiety.png | Vita AI answer: Arsenicum album vs Phosphorus in anxiety about health (Phosphorus section + summary), cropped to the answer; conversation list excluded | 2026-12-05 |
+Note: 2026-12-05 roster came from /api/doctor/appointments (admin roster 401 for the doctor). The consultation page (d45fa349…) was NOT cached: it shows a street address not in the roster.

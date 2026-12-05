@@ -1,0 +1,6 @@
+# 2026-W49 Reel — Your whole clinic day. One app. (the clinic day end-to-end)
+30 s, 1080×1920, 30 fps. Theme: the doctor's day in one app. Today's appointments → repertory inside the consultation → prescription to the pharmacy, bill paid by UPI, follow-up scheduled → Awaiting you: 0 → home on time.
+- comp/index.html: deterministic composition (`seek(t)`). To render the overlay, serve comp/ on :8765 and run `node render.js range ../out/frames 0 30 30`. comp/story.html is the story teaser.
+- tools/compose.sh 0.2 1.0: ink base + Higgsfield clip A (src 0.2 → reel 2.25–7.0) and clip B (src 1.0 → reel 21.625–25.0), with the overlay frames and the mix on top.
+- Audio: ElevenLabs VO take 1 (eleven_v4, Amit), split into 9 phrases on the cut grid (tools/mix.py); ElevenLabs music (eleven_music_v2_5) ducked under the VO; ElevenLabs SFX (tick, whoosh, chime) + local pop; −14 LUFS.
+- Footage: CAPTURED live on 2026-12-05 (demo-clinic doctor, seeded with --reset; consultation writes stubbed, all non-GET API calls stubbed, tour stubbed; names and phones pseudonymised from the doctor appointments roster). The consultation page failed the PII gate (it showed a street address not in the roster), so it was used only as a layout reference and deleted unsaved. UI rebuilt in HTML to match the captures.

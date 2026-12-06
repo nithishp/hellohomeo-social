@@ -1,33 +1,35 @@
 # Metrics
 
 ## This week's read
-_Updated Sun 2026-11-29 · window 2026-11-01 to 2026-11-28 (4 weeks; table rows plus Buffer's latest per-post stats, refreshed 2026-11-29, for 11-22 to 11-28) · the 11-27 carousel is 2 days old and the 11-28 reel 1 day old._
+_Updated Sun 2026-12-06 · window 2026-11-08 to 2026-12-05 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-06 · the 12-04 carousel is 2 days old and the 12-05 reel 1 day old._
 
-**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6aea2fa281bf336f27206cae, 6af7dbb6bb36d00909e6a217, 6b011579d9cbb430a118d079 and 6b0a4f4170e80ae8f1cd0cd2, and for stories 6aefee1b229bf05daf8afc53, 6af9289eb9a106584c85a16c and 6b0262d6846b0ee90758a6cc.
+**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6af7dbb6bb36d00909e6a217, 6b011579d9cbb430a118d079, 6b0a4f4170e80ae8f1cd0cd2 and 6b138a48440ea314295a9188, and for stories 6b0262d6846b0ee90758a6cc and 6b0b9d976deb644351fffc4e.
 
-**By type (per post):**
+**By type (per post, latest Buffer stats):**
 | type | posts | reach | likes | saves | shares | follows |
 |---|---|---|---|---|---|---|
-| reel (routine) | 3 mature (11-04, 11-14, 11-21); 11-28 at 1 day excluded | 163 | 9.3 | 4.3 | 3.0 | — |
-| carousel | 14 | 35 | 5.7 | 2.2 | 1.6 | 0 |
-| story | 24 (11-04 to 11-27) | 29 | 0.7 | n/a | n/a | — |
+| reel | 4 (11-14, 11-21, 11-28, 12-05) | 137 | 7.5 | 3.5 | 3.0 | — |
+| carousel | 12 (11-09 to 12-04) | 23 | 4.8 | 1.1 | 0.8 | 0 |
+| story | 28 (11-08 to 12-05) | 30 | 0.8 | n/a | n/a | — |
 
-**Carousels by series since the new calendar (11-04 onward):**
-| series | posts | reach | saves | shares |
+**Carousels by series (4 each):**
+| series | reach | saves | shares | posts (reach) |
 |---|---|---|---|---|
-| Practice & Compliance | 3 (DPDP 68; rates display 13; expired medicines 19) | 33 | 1.7 | 1.7 |
-| Clinic in Action | 4 (stock check 67; follow-ups 14; prescriptions 18; lab reports 11 at 2 days) | 28 | 1.3 | 1.0 |
-| Clinical Reference | 4 (Lycopodium quiz 23; one-sided cases 20; Hepar vs Silicea 26; trituration 17) | 22 | 1.8 | 0.8 |
-Each series now has 3+ posts, but the averages are driven by two early posts (DPDP 68, stock check 67). Since 11-13 every carousel, in every series, has reached 11–26. Clinical Reference keeps the best saves per reach (8%); Practice & Compliance gets the most shares.
+| Practice & Compliance | 30.5 | 1.2 | 1.5 | DPDP 71; rates display 13; expired medicines 19; Schedule K dispensing 19 |
+| Clinical Reference | 22.5 | 1.5 | 0.5 | one-sided cases 25; Hepar vs Silicea 28; trituration 19; patient vs part modalities 18 |
+| Clinic in Action | 17.0 | 0.5 | 0.5 | follow-ups 14; prescriptions 19; lab reports 16; case-sheet access 19 at 2 days |
+Without the DPDP outlier, all three series sit at 14–28 reach. Practice & Compliance still gets the most shares; Clinical Reference the most saves; Clinic in Action is lowest on every measure.
 
-**Stories by type:** teasers 14 posts, 29 reach; sourced tips 4, 30; this-or-that 3, 27; product moments 3, 28. Flat, so story type doesn't move reach.
+**Stories by type:** sourced tips 34 reach (4 posts); teasers 30 (12); product moments 30 (4); this-or-that 28 (4); reel teasers 26 (4). Flat: story type doesn't move reach. Stories crept up this week (34–39 on 12-01 to 12-03).
 
-**Best:** reel 11-04, repertory → prescription (reach 216), then reel 11-14, Scribe case sheet (213, 6 saves). Best carousel in window: "Six editions of the Organon" (11-01, reach 77, 5 saves).
-**Worst:** lab-reports carousel (11-27, reach 11 at 2 days) and clinic rates-display carousel (11-16, reach 13).
+**Best:** reel 12-05, the clinic day end-to-end: reach 245 and 332 views after one day, 7 shares, 4 saves, the first reel comments (2) since 11-04. Then reel 11-14 (Scribe case sheet, 214).
+**Worst:** carousels 11-16 rates display (13) and 11-13 follow-ups (14); reel 11-28 (billing & inventory, 26).
 
-**Watch, the main signal this week:** the carousel drop held. Seven carousels in a row (11-13 to 11-27) reached 11–26, against 52–82 before 11-04. Reels have now started to slip too: 11-21 reached 60 after 8 days, against about 215 for the first two. Stories held at about 29, so the core audience still sees the account; non-followers aren't being shown the feed posts. One good sign: the 11-28 reel held viewers for 6.3 s on average, almost double the 3.0–3.4 s of the earlier reels. Its first frame showed the product acting at once.
+**Watch, the main signal this week:** reels split cleanly in two. The three that reached 214–245 (11-04, 11-14, 12-05) had live app captures and, for 11-14 and 12-05, ElevenLabs voiceover. The two that stalled (11-21 at 61, 11-28 at 26) used locally synthesised music and SFX, and 11-28 had no voiceover and fallback screens. Only 5 reels, so treat it as a lead, not a rule. Carousels stayed under 30 for the fifth week running (11–28 since 11-13), so last week's trigger is met.
 
-**Do more of:** keep the weekly reel, opening on the product acting in frame 1 (the 11-28 style), and check its reach next Sunday. In carousels, lean Clinical Reference toward pharmacy and label-decoder topics (best saves) and Practice & Compliance toward rules that clinics share. Don't change the calendar on one more week of low reach. If 11-30 to 12-04 carousels also stay under 30, test a sharper slide-1 hook (one bold question, no subtitle).
+**Do more of:** keep the weekly reel with live captures and a real ElevenLabs voiceover and music; if credits run short, delay the voiceover rather than ship without one. This week, test a sharper carousel slide 1: one bold question, no subtitle, in all three carousels, and compare reach next Sunday. Keep Practice & Compliance on rules clinics will share; keep Clinic in Action but open on a problem the doctor feels, not on the workflow.
+
+Note: Buffer shows a post not made by this routine, 6b1442b0b32aba80411c1060 (story, 2026-12-05 19:07 IST, reach 35). It isn't in log.md.
 
 Website clicks are measured only by UTM links in Google Analytics. Instagram "profile link taps" are not website clicks.
 
@@ -81,3 +83,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-27 | story | Carousel teaser | Lab-reports teaser | 6b08fabd1fd46e62e70c4b11 | 2026-11-27-lab-reports-close-the-loop | 35 | 0 | 0 | — | — | — | — |
 | 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 5.9 s of 30 s; 38 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 22 | 3 | 0 | 0 | 0 | — | — |
 | 2026-11-28 | story | Reel teaser | Dispense-bill-stock reel teaser | 6b0a4f442a2e4f66caf87b0a | 2026-11-28-dispense-bill-stock | 29 | 1 | 0 | — | — | — | — |
+| 2026-11-29 | story | This or that (b) | Teething child: Belladonna or Chamomilla? | 6b0b9d976deb644351fffc4e | 2026-11-29-this-or-that-chamomilla | 29 | 0 | 0 | — | — | — | — |

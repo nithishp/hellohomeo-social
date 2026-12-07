@@ -84,3 +84,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 5.9 s of 30 s; 38 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 22 | 3 | 0 | 0 | 0 | — | — |
 | 2026-11-28 | story | Reel teaser | Dispense-bill-stock reel teaser | 6b0a4f442a2e4f66caf87b0a | 2026-11-28-dispense-bill-stock | 29 | 1 | 0 | — | — | — | — |
 | 2026-11-29 | story | This or that (b) | Teething child: Belladonna or Chamomilla? | 6b0b9d976deb644351fffc4e | 2026-11-29-this-or-that-chamomilla | 29 | 0 | 0 | — | — | — | — |
+| 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 3 | 0 | 0 | 1 | 0 | — |
+| 2026-11-30 | story | Carousel teaser | Schedule K dispensing teaser | 6b0cefabf3fb62025693de00 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 0 | 0 | — | — | — | — |

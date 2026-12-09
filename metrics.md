@@ -87,3 +87,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 3 | 0 | 0 | 1 | 0 | — |
 | 2026-11-30 | story | Carousel teaser | Schedule K dispensing teaser | 6b0cefabf3fb62025693de00 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 0 | 0 | — | — | — | — |
 | 2026-12-01 | story | Product moment (c) | Inventory Alerts: which remedies are running out? | 6b0e4075d9c179bf354c8a1c | 2026-12-01-inventory-alerts | 34 | 1 | 0 | — | — | — | — |
+| 2026-12-02 | carousel | Clinical Reference | Patient vs part modalities (Kent) | 6b0f92945cc14d2c86c05c62 | 2026-12-02-patient-vs-part-modalities | 20 | 4 | 0 | 0 | 0 | 0 | — |
+| 2026-12-02 | story | Carousel teaser | Patient-vs-part modalities teaser | 6b0f9296c64318af526489c4 | 2026-12-02-patient-vs-part-modalities | 38 | 1 | 0 | — | — | — | — |

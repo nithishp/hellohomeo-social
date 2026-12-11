@@ -90,3 +90,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-02 | carousel | Clinical Reference | Patient vs part modalities (Kent) | 6b0f92945cc14d2c86c05c62 | 2026-12-02-patient-vs-part-modalities | 20 | 4 | 0 | 0 | 0 | 0 | — |
 | 2026-12-02 | story | Carousel teaser | Patient-vs-part modalities teaser | 6b0f9296c64318af526489c4 | 2026-12-02-patient-vs-part-modalities | 38 | 1 | 0 | — | — | — | — |
 | 2026-12-03 | story | Sourced tip (a) | Never ask a yes-or-no question (Organon §87–88) | 6b10e37df0f85dd52c5029ae | 2026-12-03-tip-organon-87 | 39 | 2 | 0 | — | — | — | — |
+| 2026-12-04 | carousel | Clinic in Action | Case-sheet access requests | 6b1235405d26d3b54cfe812c | 2026-12-04-case-sheet-access-requests | 23 | 5 | 0 | 1 | 1 | 0 | — |
+| 2026-12-04 | story | Carousel teaser | Case-sheet access teaser | 6b1235442171fcbd6b080ab0 | 2026-12-04-case-sheet-access-requests | 35 | 1 | 0 | — | — | — | — |

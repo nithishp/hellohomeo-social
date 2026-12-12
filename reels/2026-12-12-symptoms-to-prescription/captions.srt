@@ -1,0 +1,55 @@
+1
+00:00:00,050 --> 00:00:01,600
+Symptoms to prescription.
+
+2
+00:00:01,750 --> 00:00:02,600
+One screen.
+
+3
+00:00:02,900 --> 00:00:04,150
+Three thick books.
+
+4
+00:00:04,300 --> 00:00:06,100
+One rubric you can't find.
+
+5
+00:00:06,250 --> 00:00:07,700
+And a patient waiting.
+
+6
+00:00:08,100 --> 00:00:10,900
+In HelloHomeo, type what the patient said.
+
+7
+00:00:10,950 --> 00:00:11,990
+The rubric comes up.
+
+8
+00:00:12,150 --> 00:00:13,550
+Add three rubrics.
+
+9
+00:00:13,650 --> 00:00:16,350
+The remedy analysis ranks the remedies for you.
+
+10
+00:00:16,800 --> 00:00:20,500
+Then remedy, dose and duration go straight into the prescription.
+
+11
+00:00:20,800 --> 00:00:21,600
+Case done.
+
+12
+00:00:21,750 --> 00:00:22,900
+Same screen.
+
+13
+00:00:23,300 --> 00:00:24,600
+Out the door on time.
+
+14
+00:00:26,050 --> 00:00:29,400
+Try it free for 30 days at hellohomeo.in

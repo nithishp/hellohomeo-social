@@ -21,3 +21,7 @@ Note: 2026-11-21 roster came from /api/doctor/appointments (admin roster returns
 | 2026-12-05/repertory-results-anxiety-health.png | Repertory Search "anxiety about health": Results (3), MIND - ANXIETY - health; about (see also …), cropped to the main panel | 2026-12-05 |
 | 2026-12-05/vita-ars-vs-phos-anxiety.png | Vita AI answer: Arsenicum album vs Phosphorus in anxiety about health (Phosphorus section + summary), cropped to the answer; conversation list excluded | 2026-12-05 |
 Note: 2026-12-05 roster came from /api/doctor/appointments (admin roster 401 for the doctor). The consultation page (d45fa349…) was NOT cached: it shows a street address not in the roster.
+| 2026-12-12/repertory-results-sore-throat-left.png | Repertory Search "sore throat left": Results (8), THROAT - PAIN - left - sore, EXTERNAL THROAT - PAIN - left - sore (Hello Repertory) | 2026-12-12 |
+| 2026-12-12/repertory-sheet-remedy-analysis.png | Repertory Sheet with 3 rubrics (THROAT - PAIN - left - sore; GENERALS - WAKING - after - agg.; EXTERNAL THROAT - CLOTHING agg.) → Remedy Analysis lach. 100% (score 10), kali-bi. 100% (3), crot-h. 67% (5) | 2026-12-12 |
+| 2026-12-12/prescription-items.png | Consultation → Prescription Items panel only (Medication 1, inventory search, dosage/frequency/duration fields); patient header and rail cropped out | 2026-12-12 |
+Note: 2026-12-12 roster came from /api/doctor/appointments (admin roster 401 for the doctor). The full consultation page was NOT cached (patient ID and avatar initial visible); only the Prescription Items crop.

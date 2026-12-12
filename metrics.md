@@ -92,3 +92,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-03 | story | Sourced tip (a) | Never ask a yes-or-no question (Organon §87–88) | 6b10e37df0f85dd52c5029ae | 2026-12-03-tip-organon-87 | 39 | 2 | 0 | — | — | — | — |
 | 2026-12-04 | carousel | Clinic in Action | Case-sheet access requests | 6b1235405d26d3b54cfe812c | 2026-12-04-case-sheet-access-requests | 23 | 5 | 0 | 1 | 1 | 0 | — |
 | 2026-12-04 | story | Carousel teaser | Case-sheet access teaser | 6b1235442171fcbd6b080ab0 | 2026-12-04-case-sheet-access-requests | 35 | 1 | 0 | — | — | — | — |
+| 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 527 | 12 | 2 | 5 | 8 | — | — |
+| 2026-12-05 | story | Reel teaser | Clinic-day reel teaser | 6b138a4c7dfe7571aa26b243 | 2026-12-05-clinic-day-one-app | 37 | 0 | 0 | — | — | — | — |

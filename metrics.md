@@ -1,35 +1,35 @@
 # Metrics
 
 ## This week's read
-_Updated Sun 2026-12-06 · window 2026-11-08 to 2026-12-05 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-06 · the 12-04 carousel is 2 days old and the 12-05 reel 1 day old._
+_Updated Sun 2026-12-13 · window 2026-11-15 to 2026-12-12 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-13 · the 12-11 carousel is 2 days old; the 12-12 reel has no stats yet and is left out._
 
-**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6af7dbb6bb36d00909e6a217, 6b011579d9cbb430a118d079, 6b0a4f4170e80ae8f1cd0cd2 and 6b138a48440ea314295a9188, and for stories 6b0262d6846b0ee90758a6cc and 6b0b9d976deb644351fffc4e.
+**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6b011579d9cbb430a118d079, 6b0a4f4170e80ae8f1cd0cd2, 6b138a48440ea314295a9188 and 6b1cc4d5e4127730e13cd981, and for story 6b14d8316f7991d6c50bcded.
 
 **By type (per post, latest Buffer stats):**
 | type | posts | reach | likes | saves | shares | follows |
 |---|---|---|---|---|---|---|
-| reel | 4 (11-14, 11-21, 11-28, 12-05) | 137 | 7.5 | 3.5 | 3.0 | — |
-| carousel | 12 (11-09 to 12-04) | 23 | 4.8 | 1.1 | 0.8 | 0 |
-| story | 28 (11-08 to 12-05) | 30 | 0.8 | n/a | n/a | — |
+| reel | 3 (11-21, 11-28, 12-05) | 206 | 8.0 | 3.0 | 3.0 | — |
+| carousel | 12 (11-16 to 12-11) | 19 | 4.8 | 0.7 | 0.5 | 0 |
+| story | 27 (11-15 to 12-11) | 32 | 0.7 | n/a | n/a | — |
 
 **Carousels by series (4 each):**
 | series | reach | saves | shares | posts (reach) |
 |---|---|---|---|---|
-| Practice & Compliance | 30.5 | 1.2 | 1.5 | DPDP 71; rates display 13; expired medicines 19; Schedule K dispensing 19 |
-| Clinical Reference | 22.5 | 1.5 | 0.5 | one-sided cases 25; Hepar vs Silicea 28; trituration 19; patient vs part modalities 18 |
-| Clinic in Action | 17.0 | 0.5 | 0.5 | follow-ups 14; prescriptions 19; lab reports 16; case-sheet access 19 at 2 days |
-Without the DPDP outlier, all three series sit at 14–28 reach. Practice & Compliance still gets the most shares; Clinical Reference the most saves; Clinic in Action is lowest on every measure.
+| Practice & Compliance | 19.2 | 0.5 | 0.8 | rates display 13; expired medicines 19; Schedule K dispensing 27; cure claims 18 |
+| Clinical Reference | 21.8 | 1.0 | 0.2 | Hepar vs Silicea 28; trituration 19; patient vs part modalities 20; Lachesis quiz 20 |
+| Clinic in Action | 17.2 | 0.5 | 0.5 | prescriptions 19; lab reports 16; case-sheet access 23; follow-up pre-read 11 at 2 days |
+All three series sit at 11–28 reach; the gap between them is smaller than the noise. Clinical Reference still leads on saves and now on reach; the Lachesis quiz drew 3 comments, the most on any carousel since October.
 
-**Stories by type:** sourced tips 34 reach (4 posts); teasers 30 (12); product moments 30 (4); this-or-that 28 (4); reel teasers 26 (4). Flat: story type doesn't move reach. Stories crept up this week (34–39 on 12-01 to 12-03).
+**Stories by type:** sourced tips 35 reach (4 posts); product moments 32 (4); carousel teasers 32 (12); reel teasers 31 (3); this-or-that 30 (4). Still flat by type, but rising overall: every story from 12-01 on reached 34–41, against 24–33 in late November.
 
-**Best:** reel 12-05, the clinic day end-to-end: reach 245 and 332 views after one day, 7 shares, 4 saves, the first reel comments (2) since 11-04. Then reel 11-14 (Scribe case sheet, 214).
-**Worst:** carousels 11-16 rates display (13) and 11-13 follow-ups (14); reel 11-28 (billing & inventory, 26).
+**This week's test (one bold question on slide 1, no subtitle):** no lift. The three carousels reached 18, 20 and 11 (avg 16) against 19–23 the week before. The cover isn't what holds carousels back; reach is the ceiling of the current audience.
 
-**Watch, the main signal this week:** reels split cleanly in two. The three that reached 214–245 (11-04, 11-14, 12-05) had live app captures and, for 11-14 and 12-05, ElevenLabs voiceover. The two that stalled (11-21 at 61, 11-28 at 26) used locally synthesised music and SFX, and 11-28 had no voiceover and fallback screens. Only 5 reels, so treat it as a lead, not a rule. Carousels stayed under 30 for the fifth week running (11–28 since 11-13), so last week's trigger is met.
+**Best:** reel 12-05, the clinic day end-to-end: reach 527, 740 views, 8 shares, 5 saves, 2 comments, up from 245 a week ago, so it is still being pushed. Average watch only 3.3 s of 30 s, so the first 3 seconds carry it.
+**Worst:** carousels 11-16 rates display (13) and 12-11 follow-up pre-read (11 at 2 days); reel 11-28 (billing & inventory, 29).
 
-**Do more of:** keep the weekly reel with live captures and a real ElevenLabs voiceover and music; if credits run short, delay the voiceover rather than ship without one. This week, test a sharper carousel slide 1: one bold question, no subtitle, in all three carousels, and compare reach next Sunday. Keep Practice & Compliance on rules clinics will share; keep Clinic in Action but open on a problem the doctor feels, not on the workflow.
+**Do more of:** reels with live captures, ElevenLabs voiceover and music; they reach 10× a carousel and are the only format bringing new viewers. Next Saturday, make frame 1 to 3 s even stronger (avg watch 3.3 s), and see whether the 12-12 reel (same live-capture recipe) repeats 12-05. Drop the slide-1 test; for carousels, try a quiz or "this or that" angle in Clinical Reference again (it drew comments) and keep Practice & Compliance on rules clinics will share.
 
-Note: Buffer shows a post not made by this routine, 6b1442b0b32aba80411c1060 (story, 2026-12-05 19:07 IST, reach 35). It isn't in log.md.
+Note: Buffer shows a post not made by this routine, 6b1442b0b32aba80411c1060 (video story, 2026-12-05 19:07 IST, reach 46). It isn't in log.md.
 
 Website clicks are measured only by UTM links in Google Analytics. Instagram "profile link taps" are not website clicks.
 
@@ -65,26 +65,26 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-16 | carousel | Practice & Compliance | Clinic rates display (CE Act 2010) | 6afa7b7ba869c35e5bb5b030 | 2026-11-16-clinic-rates-display | 13 | 3 | 0 | 0 | 0 | 0 | — |
 | 2026-11-16 | story | Carousel teaser | Clinic rates-display teaser | 6afa7b7fff465c57dace5801 | 2026-11-16-clinic-rates-display | 27 | 0 | 0 | — | — | — | — |
 | 2026-11-17 | story | Product moment (c) | Vita AI compares Nux vomica vs Lycopodium | 6afbcb9ddf36f4d82566b407 | 2026-11-17-vita-compare | 28 | 0 | 0 | — | — | — | — |
-| 2026-11-18 | carousel | Clinical Reference | Hepar sulph vs Silicea | 6afd1d6093fa11d37d03db54 | 2026-11-18-hepar-sulph-vs-silicea | 26 | 6 | 1 | 1 | 0 | 0 | — |
+| 2026-11-18 | carousel | Clinical Reference | Hepar sulph vs Silicea | 6afd1d6093fa11d37d03db54 | 2026-11-18-hepar-sulph-vs-silicea | 28 | 6 | 1 | 1 | 0 | 0 | — |
 | 2026-11-18 | story | Carousel teaser | Teaser of the Hepar sulph vs Silicea cover | 6afd1d64aa3b065dd96de59b | 2026-11-18-hepar-sulph-vs-silicea | 30 | 1 | 0 | — | — | — | — |
 | 2026-11-19 | story | Sourced tip (a) | Let them talk; write their exact words (Organon §84) | 6afe6e9bf6b6aa0cd49b3d23 | 2026-11-19-tip-organon-84 | 33 | 0 | 0 | — | — | — | — |
-| 2026-11-20 | carousel | Clinic in Action | Prescriptions in five parts | 6affc085738ce4635f831f5b | 2026-11-20-prescription-five-parts | 18 | 6 | 0 | 1 | 1 | 0 | — |
+| 2026-11-20 | carousel | Clinic in Action | Prescriptions in five parts | 6affc085738ce4635f831f5b | 2026-11-20-prescription-five-parts | 19 | 6 | 0 | 1 | 1 | 0 | — |
 | 2026-11-20 | story | Carousel teaser | Prescription five-parts teaser | 6affc089ca85ebefb0f2767d | 2026-11-20-prescription-five-parts | 32 | 0 | 0 | — | — | — | — |
-| 2026-11-21 | reel | Reel: follow-ups & reminders | Book once. Reminders go out. (avg watch 3.4 s of 30 s; 89 views) | 6b011579d9cbb430a118d079 | 2026-11-21-follow-ups-reminders | 60 | 8 | 0 | 2 | 0 | — | — |
+| 2026-11-21 | reel | Reel: follow-ups & reminders | Book once. Reminders go out. (avg watch 3.4 s of 30 s; 89 views) | 6b011579d9cbb430a118d079 | 2026-11-21-follow-ups-reminders | 62 | 8 | 0 | 2 | 0 | — | — |
 | 2026-11-21 | story | Reel teaser | Follow-ups reel teaser | 6b01157d5e993799d84d1f36 | 2026-11-21-follow-ups-reminders | 27 | 2 | 0 | — | — | — | — |
 | 2026-11-22 | story | This or that (b) | Dry mouth without thirst: Bryonia or Pulsatilla? | 6b0262d6846b0ee90758a6cc | 2026-11-22-this-or-that-thirstless | 28 | 1 | 0 | — | — | — | — |
 | 2026-11-23 | carousel | Practice & Compliance | Expired medicines: which bin? (BMW Rules 2016) | 6b03b513c72676f5e981e6c4 | 2026-11-23-expired-medicines-yellow-bag | 19 | 5 | 0 | 1 | 2 | 0 | — |
 | 2026-11-23 | story | Carousel teaser | Expired-medicines teaser | 6b03b517a6de38de9eb6d48d | 2026-11-23-expired-medicines-yellow-bag | 24 | 1 | 0 | — | — | — | — |
 | 2026-11-24 | story | Product moment (c) | Quick Bill: walk-in patient billed in one screen | 6b0506246734c08a26ab737c | 2026-11-24-quick-bill | 25 | 1 | 0 | — | — | — | — |
-| 2026-11-25 | carousel | Clinical Reference | Trituration: Silicea 30C | 6b0657b85d949f6c2a6d6e79 | 2026-11-25-trituration-silicea-30c | 18 | 4 | 0 | 2 | 1 | 0 | — |
+| 2026-11-25 | carousel | Clinical Reference | Trituration: Silicea 30C | 6b0657b85d949f6c2a6d6e79 | 2026-11-25-trituration-silicea-30c | 19 | 4 | 0 | 2 | 1 | 0 | — |
 | 2026-11-25 | story | Carousel teaser | Trituration teaser | 6b0657ba5d949f6c2a6d6ed9 | 2026-11-25-trituration-silicea-30c | 27 | 1 | 0 | — | — | — | — |
 | 2026-11-26 | story | Sourced tip (a) | At follow-up, reuse the first-visit list (Organon §104) | 6b07a8f0b8e2338b8588529d | 2026-11-26-tip-organon-104 | 29 | 1 | 0 | — | — | — | — |
-| 2026-11-27 | carousel | Clinic in Action | Lab reports: close the loop | 6b08fabb062ed764a8ddb3f2 | 2026-11-27-lab-reports-close-the-loop | 15 | 3 | 0 | 0 | 0 | 0 | — |
+| 2026-11-27 | carousel | Clinic in Action | Lab reports: close the loop | 6b08fabb062ed764a8ddb3f2 | 2026-11-27-lab-reports-close-the-loop | 16 | 3 | 0 | 0 | 0 | 0 | — |
 | 2026-11-27 | story | Carousel teaser | Lab-reports teaser | 6b08fabd1fd46e62e70c4b11 | 2026-11-27-lab-reports-close-the-loop | 35 | 0 | 0 | — | — | — | — |
-| 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 5.9 s of 30 s; 38 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 22 | 3 | 0 | 0 | 0 | — | — |
+| 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 6.4 s of 30 s; 47 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 29 | 4 | 0 | 2 | 1 | — | — |
 | 2026-11-28 | story | Reel teaser | Dispense-bill-stock reel teaser | 6b0a4f442a2e4f66caf87b0a | 2026-11-28-dispense-bill-stock | 29 | 1 | 0 | — | — | — | — |
 | 2026-11-29 | story | This or that (b) | Teething child: Belladonna or Chamomilla? | 6b0b9d976deb644351fffc4e | 2026-11-29-this-or-that-chamomilla | 29 | 0 | 0 | — | — | — | — |
-| 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 3 | 0 | 0 | 1 | 0 | — |
+| 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 27 | 3 | 0 | 0 | 1 | 0 | — |
 | 2026-11-30 | story | Carousel teaser | Schedule K dispensing teaser | 6b0cefabf3fb62025693de00 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 0 | 0 | — | — | — | — |
 | 2026-12-01 | story | Product moment (c) | Inventory Alerts: which remedies are running out? | 6b0e4075d9c179bf354c8a1c | 2026-12-01-inventory-alerts | 34 | 1 | 0 | — | — | — | — |
 | 2026-12-02 | carousel | Clinical Reference | Patient vs part modalities (Kent) | 6b0f92945cc14d2c86c05c62 | 2026-12-02-patient-vs-part-modalities | 20 | 4 | 0 | 0 | 0 | 0 | — |
@@ -92,5 +92,6 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-03 | story | Sourced tip (a) | Never ask a yes-or-no question (Organon §87–88) | 6b10e37df0f85dd52c5029ae | 2026-12-03-tip-organon-87 | 39 | 2 | 0 | — | — | — | — |
 | 2026-12-04 | carousel | Clinic in Action | Case-sheet access requests | 6b1235405d26d3b54cfe812c | 2026-12-04-case-sheet-access-requests | 23 | 5 | 0 | 1 | 1 | 0 | — |
 | 2026-12-04 | story | Carousel teaser | Case-sheet access teaser | 6b1235442171fcbd6b080ab0 | 2026-12-04-case-sheet-access-requests | 35 | 1 | 0 | — | — | — | — |
-| 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 527 | 12 | 2 | 5 | 8 | — | — |
+| 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. (avg watch 3.3 s of 30 s; 740 views) | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 527 | 12 | 2 | 5 | 8 | — | — |
 | 2026-12-05 | story | Reel teaser | Clinic-day reel teaser | 6b138a4c7dfe7571aa26b243 | 2026-12-05-clinic-day-one-app | 37 | 0 | 0 | — | — | — | — |
+| 2026-12-06 | story | This or that (b) | Very thirsty, only sips: Phosphorus or Arsenicum album? | 6b14d8316f7991d6c50bcded | 2026-12-06-this-or-that-thirst-sips | 39 | 2 | 0 | — | — | — | — |

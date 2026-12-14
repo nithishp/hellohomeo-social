@@ -95,3 +95,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. (avg watch 3.3 s of 30 s; 740 views) | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 527 | 12 | 2 | 5 | 8 | — | — |
 | 2026-12-05 | story | Reel teaser | Clinic-day reel teaser | 6b138a4c7dfe7571aa26b243 | 2026-12-05-clinic-day-one-app | 37 | 0 | 0 | — | — | — | — |
 | 2026-12-06 | story | This or that (b) | Very thirsty, only sips: Phosphorus or Arsenicum album? | 6b14d8316f7991d6c50bcded | 2026-12-06-this-or-that-thirst-sips | 39 | 2 | 0 | — | — | — | — |
+| 2026-12-07 | carousel | Practice & Compliance | Cure claims in clinic posts (Drugs and Magic Remedies Act 1954) | 6b162a371a952c2c3847b2ba | 2026-12-07-cure-claims-in-clinic-posts | 20 | 9 | 0 | 1 | 0 | 0 | — |
+| 2026-12-07 | story | Carousel teaser | Cure-claims teaser | 6b162a391a952c2c3847b344 | 2026-12-07-cure-claims-in-clinic-posts | 35 | 0 | 0 | — | — | — | — |

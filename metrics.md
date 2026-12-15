@@ -97,3 +97,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-06 | story | This or that (b) | Very thirsty, only sips: Phosphorus or Arsenicum album? | 6b14d8316f7991d6c50bcded | 2026-12-06-this-or-that-thirst-sips | 39 | 2 | 0 | — | — | — | — |
 | 2026-12-07 | carousel | Practice & Compliance | Cure claims in clinic posts (Drugs and Magic Remedies Act 1954) | 6b162a371a952c2c3847b2ba | 2026-12-07-cure-claims-in-clinic-posts | 20 | 9 | 0 | 1 | 0 | 0 | — |
 | 2026-12-07 | story | Carousel teaser | Cure-claims teaser | 6b162a391a952c2c3847b344 | 2026-12-07-cure-claims-in-clinic-posts | 35 | 0 | 0 | — | — | — | — |
+| 2026-12-08 | story | Product moment (c) | Repertory search: plain words to rubric | 6b177ab2fefd84487b3ad9b5 | 2026-12-08-repertory-plain-words | 41 | 1 | 0 | — | — | — | — |

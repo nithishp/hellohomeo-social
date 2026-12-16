@@ -98,3 +98,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-07 | carousel | Practice & Compliance | Cure claims in clinic posts (Drugs and Magic Remedies Act 1954) | 6b162a371a952c2c3847b2ba | 2026-12-07-cure-claims-in-clinic-posts | 20 | 9 | 0 | 1 | 0 | 0 | — |
 | 2026-12-07 | story | Carousel teaser | Cure-claims teaser | 6b162a391a952c2c3847b344 | 2026-12-07-cure-claims-in-clinic-posts | 35 | 0 | 0 | — | — | — | — |
 | 2026-12-08 | story | Product moment (c) | Repertory search: plain words to rubric | 6b177ab2fefd84487b3ad9b5 | 2026-12-08-repertory-plain-words | 41 | 1 | 0 | — | — | — | — |
+| 2026-12-09 | carousel | Clinical Reference | Guess the remedy: Lachesis (3 keynotes) | 6b18ccb5ee4647a4ea52f477 | 2026-12-09-guess-the-remedy-lachesis | 25 | 8 | 3 | 1 | 0 | 0 | — |
+| 2026-12-09 | story | Carousel teaser | Lachesis quiz teaser | 6b18ccb9ee4647a4ea52f530 | 2026-12-09-guess-the-remedy-lachesis | 38 | 1 | 0 | — | — | — | — |

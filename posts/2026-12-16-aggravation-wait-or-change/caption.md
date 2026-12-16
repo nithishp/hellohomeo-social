@@ -19,3 +19,5 @@ More at hellohomeo.in (link in bio)
 #homeopathy #organonofmedicine #homoeopathicdoctor #BHMS #homeopathyclinic
 
 Story: stories/2026-12-16/story.png (19:30 IST)
+
+Buffer: carousel 6b22076811a78920f862bea5, story 6b22076bff6a69206468881b (URL-sourced assets; upload_asset still refused)

@@ -100,3 +100,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-08 | story | Product moment (c) | Repertory search: plain words to rubric | 6b177ab2fefd84487b3ad9b5 | 2026-12-08-repertory-plain-words | 41 | 1 | 0 | — | — | — | — |
 | 2026-12-09 | carousel | Clinical Reference | Guess the remedy: Lachesis (3 keynotes) | 6b18ccb5ee4647a4ea52f477 | 2026-12-09-guess-the-remedy-lachesis | 25 | 8 | 3 | 1 | 0 | 0 | — |
 | 2026-12-09 | story | Carousel teaser | Lachesis quiz teaser | 6b18ccb9ee4647a4ea52f530 | 2026-12-09-guess-the-remedy-lachesis | 38 | 1 | 0 | — | — | — | — |
+| 2026-12-10 | story | Sourced tip (a) | Organon §90: write what you see, not only what they say | 6b1a1de7daef79825d777019 | 2026-12-10-tip-organon-90 | 38 | 0 | 0 | — | — | — | — |

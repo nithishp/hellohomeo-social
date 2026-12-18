@@ -101,3 +101,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-09 | carousel | Clinical Reference | Guess the remedy: Lachesis (3 keynotes) | 6b18ccb5ee4647a4ea52f477 | 2026-12-09-guess-the-remedy-lachesis | 25 | 8 | 3 | 1 | 0 | 0 | — |
 | 2026-12-09 | story | Carousel teaser | Lachesis quiz teaser | 6b18ccb9ee4647a4ea52f530 | 2026-12-09-guess-the-remedy-lachesis | 38 | 1 | 0 | — | — | — | — |
 | 2026-12-10 | story | Sourced tip (a) | Organon §90: write what you see, not only what they say | 6b1a1de7daef79825d777019 | 2026-12-10-tip-organon-90 | 38 | 0 | 0 | — | — | — | — |
+| 2026-12-11 | carousel | Clinic in Action | Follow-up pre-read | 6b1b6fe98c76380bddaa18b7 | 2026-12-11-follow-up-pre-read | 14 | 7 | 0 | 0 | 0 | 0 | — |
+| 2026-12-11 | story | Carousel teaser | Follow-up pre-read teaser | 6b1b6feca8083ebd2166fa24 | 2026-12-11-follow-up-pre-read | 35 | 1 | 0 | — | — | — | — |

@@ -1,0 +1,281 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+:root{--ink:#070C1F;--jade:#10B880;--jd:#06805A;--jod:#5FD6AC;--tint:#E8F8F1;--txt:#0B1220;--muted:#6A7385;--amb:#B45309;--ambl:#FFF7E8;--ambb:#F5C77E;--red:#DC2626}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+body{font-family:Poppins;color:#fff;position:relative}
+.L{position:absolute;inset:0}
+#bg{background:var(--ink);overflow:hidden}
+#dots{position:absolute;left:-200px;top:-200px;width:1480px;height:2600px;background-image:radial-gradient(rgba(95,214,172,.10) 2px,transparent 2.5px);background-size:48px 48px}
+#ghost{position:absolute;left:150px;width:860px;height:980px;top:470px;border-radius:40px;background:rgba(95,214,172,.05);border:2px solid rgba(95,214,172,.10)}
+#shade{background:linear-gradient(180deg,rgba(7,12,31,.9) 0%,rgba(7,12,31,.5) 24%,rgba(7,12,31,0) 40%,rgba(7,12,31,0) 60%,rgba(7,12,31,.75) 77%,rgba(7,12,31,.9) 100%)}
+.head{position:absolute;left:72px;right:72px;top:250px;font-family:Inter;font-weight:800;font-size:88px;line-height:1.04;letter-spacing:-2.5px}
+.head .a{color:var(--jade)}
+.kin{position:absolute;left:72px;right:72px;font-family:Inter;font-weight:800;font-size:104px;letter-spacing:-3px;line-height:1.02;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.card{position:absolute;left:72px;width:936px;background:#fff;border-radius:32px;color:var(--txt);box-shadow:0 40px 80px -45px rgba(8,58,44,.5),0 0 0 2px rgba(16,184,128,.18);overflow:hidden}
+/* Vita sheet chrome */
+.vh{display:flex;align-items:center;gap:22px;padding:30px 36px;border-bottom:2px solid #EEF1F6}
+.vlogo{width:76px;height:76px;border-radius:20px;background:linear-gradient(150deg,#12C088,#06805A);display:flex;align-items:center;justify-content:center;flex:none}
+.vlogo svg{width:42px;height:42px}
+.vt{font-family:Inter;font-weight:800;font-size:46px;letter-spacing:-1px;line-height:1.05}
+.vs{font-size:31px;color:var(--muted)}
+.vb{padding:30px 36px 34px}
+/* review card (VitaChatSheet pending state) */
+.rc{border-radius:26px;border:3px solid rgba(245,158,11,.38);background:rgba(245,158,11,.07);overflow:hidden}
+.rch{display:flex;align-items:center;justify-content:space-between;padding:20px 26px;border-bottom:2px solid rgba(245,158,11,.25)}
+.rct{display:flex;align-items:center;gap:14px;font-size:40px;font-weight:600;color:var(--amb)}
+.rct svg{width:38px;height:38px}
+.rv{font-size:30px;font-weight:500;color:var(--muted);padding:6px 16px;border-radius:12px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;padding:20px 24px}
+.chip{font-size:34px;font-weight:500;padding:8px 18px;border-radius:12px;background:rgba(245,158,11,.14);border:2px solid rgba(245,158,11,.3);color:#92400E}
+.rows .fr{display:flex;gap:20px;align-items:center;padding:13px 26px;border-top:2px solid rgba(0,0,0,.07)}
+.rows .fr:first-child{border-top:0}
+.fr .k{font-size:26px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px}
+.fr .e{font-size:24px;font-style:italic;color:#94A3B8;margin:0 0 2px}
+.fr .v{font-size:37px;color:#3B4658;line-height:1.25}
+.fr .tg{margin-left:auto;flex:none;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid rgba(16,184,128,.5);background:rgba(16,184,128,.2);color:#0B7A56}
+.fr .tg svg{width:30px;height:30px}
+.fr.off{background:rgba(239,68,68,.05)}
+.fr.off .k,.fr.off .v,.fr.off .e{opacity:.45}
+.fr.off .tg{border-color:rgba(239,68,68,.5);background:rgba(239,68,68,.18);color:var(--red)}
+.acts{display:flex;gap:16px;padding:18px 24px;border-top:2px solid rgba(245,158,11,.25)}
+.btn{flex:1;height:78px;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:32px;font-weight:600}
+.btn svg{width:30px;height:30px}
+.rej{border:2px solid rgba(239,68,68,.35);color:var(--red)}
+.app{background:rgba(16,184,128,.16);border:2px solid rgba(16,184,128,.45);color:#0B7A56}
+/* accepted badge */
+.ok{border-radius:22px;border:3px solid rgba(16,184,128,.35);background:rgba(16,184,128,.10);padding:22px 24px}
+.okt{display:flex;align-items:center;gap:14px;font-size:34px;font-weight:500;color:#0B7A56}
+.okt svg{width:38px;height:38px;flex:none}
+.okc{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.okc span{font-size:34px;font-weight:500;padding:8px 18px;border-radius:12px;background:rgba(16,184,128,.2);border:2px solid rgba(16,184,128,.3);color:#0B7A56}
+/* chat */
+.bub{max-width:760px;border-radius:28px;padding:22px 30px;font-size:38px;line-height:1.35}
+.me{margin-left:auto;background:linear-gradient(90deg,#10B880,#0d9488);color:#fff;border-bottom-right-radius:8px}
+.vm{display:flex;gap:18px;align-items:flex-start;margin-top:26px}
+.va{width:62px;height:62px;border-radius:16px;background:linear-gradient(150deg,#12C088,#06805A);display:flex;align-items:center;justify-content:center;flex:none}
+.va svg{width:34px;height:34px}
+.tool{display:flex;align-items:center;gap:14px;font-size:34px;color:#0B7A56;padding-top:10px}
+.tool svg{width:34px;height:34px}
+.inb{margin-top:30px;height:96px;border-radius:24px;background:#F4F6FA;border:2px solid #E3E8F0;display:flex;align-items:center;padding:0 28px;font-size:36px;color:#94A3B8;gap:16px}
+.sendb{margin-left:auto;width:72px;height:72px;border-radius:18px;background:linear-gradient(150deg,#12C088,#0d9488);display:flex;align-items:center;justify-content:center}
+.sendb svg{width:34px;height:34px}
+.caret{display:inline-block;width:3px;height:42px;background:var(--jade);vertical-align:-7px;margin-left:2px}
+/* form */
+.fh{padding:30px 38px 10px;font-family:Inter;font-weight:800;font-size:46px;letter-spacing:-1px}
+.fb{padding:10px 38px 36px}
+.fl{font-size:33px;color:var(--muted);font-weight:500;margin:20px 0 10px}
+.fi{min-height:96px;border-radius:20px;background:#F4F6FA;border:3px solid #E3E8F0;padding:20px 26px;font-size:41px;color:var(--txt);line-height:1.3}
+.fi.hl{border-color:var(--jade);background:#F0FBF6;box-shadow:0 0 0 8px rgba(16,184,128,.15)}
+.toast{position:absolute;left:92px;right:92px;min-height:120px;border-radius:24px;background:#D9F4E8;border:2px solid #9fe3c8;color:#0B5F45;display:flex;align-items:center;gap:20px;padding:20px 30px;font-size:34px;font-weight:500;line-height:1.3;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.toast svg{width:46px;height:46px;flex:none}
+/* consultation header */
+.ch{padding:32px 44px 22px}
+.ct{font-family:Inter;font-weight:800;font-size:58px;letter-spacing:-1.2px}
+.pb{display:flex;align-items:center;gap:22px;margin-top:16px}
+.bar{width:300px;height:14px;border-radius:99px;background:#E3E8F0;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#10B880,#0d9488);width:0}
+.pbt{font-size:34px;color:var(--muted)}
+.rail{padding:4px 30px 30px}
+.rr{display:flex;align-items:center;gap:24px;height:68px;padding:0 16px;border-radius:20px;font-size:40px;color:#3B4658}
+.ck{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;border:3px solid #D5DAE3;background:#fff}
+.ck svg{width:28px;height:28px;opacity:0}
+.ck.on{background:var(--jade);border-color:var(--jade)}.ck.on svg{opacity:1}
+.cbtn{display:inline-flex;align-items:center;gap:12px;font-size:34px;font-weight:600;color:#fff;background:linear-gradient(90deg,#10B880,#0d9488);border-radius:18px;padding:16px 30px}
+.cbtn svg{width:32px;height:32px}
+#cap{position:absolute;left:72px;right:72px;top:1460px;display:flex;justify-content:center}
+#cap span{background:rgba(7,12,31,.84);border-radius:18px;padding:14px 26px;font-weight:500;font-size:42px;line-height:1.35;text-align:center;max-width:936px;color:#fff}
+.cta{position:absolute;left:0;right:0;text-align:center}
+.vis{visibility:hidden}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="spark" viewBox="0 0 24 24"><path fill="#fff" d="M12 1.5c.5 4.9 2.6 7.9 9.5 10.5-6.9 2.6-9 5.6-9.5 10.5-.5-4.9-2.6-7.9-9.5-10.5C9.4 9.4 11.5 6.4 12 1.5z"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<div class="L" id="bg"><div id="dots"></div><div id="ghost"></div></div>
+<div class="L" id="shade" style="opacity:0"></div>
+
+<!-- HOOK + loop: Vita review card -->
+<div class="L" id="s-hook">
+ <div class="head" id="hh">Vita drafts.<br><span class="a">You approve.</span></div>
+ <div class="card" id="hc" style="top:580px">
+  <div class="vh"><div class="vlogo"><svg><use href="#spark"/></svg></div><div><div class="vt">Vita</div><div class="vs">Inside this consultation</div></div></div>
+  <div class="vb">
+   <div class="rc" id="hrc">
+    <div class="rch"><div class="rct"><svg><use href="#zap"/></svg><span>4 fields ready to fill</span></div><div class="rv">Review</div></div>
+    <div class="chips"><span class="chip" id="hc0">Chief Complaints</span><span class="chip" id="hc1">Modalities</span><span class="chip" id="hc2">Mental &amp; Emotional State</span><span class="chip" id="hc3">Past History</span></div>
+    <div class="acts"><div class="btn rej"><svg><use href="#x"/></svg>Reject</div><div class="btn app" id="happ"><svg><use href="#tick"/></svg>Apply</div></div>
+   </div>
+   <div class="ok" id="hok" style="display:none"><div class="okt"><svg><use href="#tick"/></svg>4 fields applied - click a field to review</div>
+    <div class="okc"><span>Chief Complaints</span><span>Modalities</span><span>Mental &amp; Emotional State</span><span>Past History</span></div></div>
+  </div>
+ </div>
+</div>
+
+<!-- PAIN (over clip A) -->
+<div class="L" id="s-pain">
+ <div class="kin" id="k1" style="top:300px">Clinic closed.</div>
+ <div class="kin" id="k2" style="top:420px;color:var(--jod)">Case sheets<br>still open.</div>
+</div>
+
+<!-- PAYOFF 1: ask Vita -->
+<div class="L" id="s-p1">
+ <div class="head" id="h1">Just ask<br><span class="a">Vita.</span></div>
+ <div class="card" id="c1" style="top:580px">
+  <div class="vh"><div class="vlogo"><svg><use href="#spark"/></svg></div><div><div class="vt">Vita</div><div class="vs">Inside this consultation</div></div></div>
+  <div class="vb">
+   <div class="bub me" id="b1" style="width:fit-content"><span id="q"></span><span class="caret" id="qc"></span></div>
+   <div class="vm" id="vm1"><div class="va"><svg><use href="#spark"/></svg></div><div class="tool" id="tl"><svg><use href="#zap"/></svg>Filling consultation form…</div></div>
+   <div class="inb"><span>Ask Vita…</span><div class="sendb" id="sb"><svg><use href="#send"/></svg></div></div>
+  </div>
+ </div>
+</div>
+
+<!-- PAYOFF 2: review card expanded, untick one -->
+<div class="L" id="s-p2">
+ <div class="head" id="h2">Every field,<br><span class="a">yours to check.</span></div>
+ <div class="card" id="c2" style="top:560px">
+  <div class="vb" style="padding:24px 28px 26px">
+   <div class="rc">
+    <div class="rch"><div class="rct"><svg><use href="#zap"/></svg><span>4 fields ready to fill</span></div><div class="rv" id="rvb">Review</div></div>
+    <div class="chips" id="p2chips"><span class="chip">Chief Complaints</span><span class="chip">Modalities</span><span class="chip">Mental &amp; Emotional State</span><span class="chip">Past History</span></div>
+    <div class="rows" id="p2rows" style="display:none">
+     <div class="fr" id="r0"><div><div class="k">Chief Complaints</div><div class="e">Currently empty</div><div class="v">Anxiety with palpitations.</div></div><div class="tg"><svg><use href="#tick"/></svg></div></div>
+     <div class="fr" id="r1"><div><div class="k">Modalities</div><div class="e">Currently empty</div><div class="v">Palpitations worse at night.</div></div><div class="tg"><svg><use href="#tick"/></svg></div></div>
+     <div class="fr" id="r2"><div><div class="k">Mental &amp; Emotional State</div><div class="e">Currently empty</div><div class="v">Anxious; desires company.</div></div><div class="tg"><svg><use href="#tick"/></svg></div></div>
+     <div class="fr" id="r3"><div><div class="k">Past History</div><div class="e">Currently empty</div><div class="v">Past grief.</div></div><div class="tg" id="r3t"><svg id="r3s"><use href="#tick"/></svg></div></div>
+    </div>
+    <div class="acts"><div class="btn rej"><svg><use href="#x"/></svg>Reject</div><div class="btn app" id="p2app"><svg><use href="#tick"/></svg>Apply</div></div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<!-- PAYOFF 3: applied, toast, field highlighted -->
+<div class="L" id="s-p3">
+ <div class="head" id="h3">Apply.<br><span class="a">It's in the form.</span></div>
+ <div class="card" id="c3" style="top:580px">
+  <div class="fh">Case sheet</div>
+  <div class="fb">
+   <div class="fl">Chief Complaints</div><div class="fi" id="f0"><span id="f0t"></span></div>
+   <div class="fl">Modalities</div><div class="fi" id="f1"><span id="f1t"></span></div>
+   <div class="fl">Mental &amp; Emotional State</div><div class="fi" id="f2"><span id="f2t"></span></div>
+   <div class="fl">Past History</div><div class="fi" id="f3"><span style="color:#94A3B8">You write this one.</span></div>
+  </div>
+ </div>
+ <div class="toast" id="toast" style="top:1290px"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#10B880"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Vita filled 3 fields - click any field below to review.</span></div>
+</div>
+
+<!-- RESULT -->
+<div class="L" id="s-res">
+ <div class="head" id="h4">Case sheet done.<br><span class="a">Before you leave.</span></div>
+ <div class="card" id="c4" style="top:580px">
+  <div class="ch"><div class="ct">Consultation</div><div class="pb"><div class="bar"><i id="pbar"></i></div><div class="pbt"><span id="pn">5</span>/8 sections</div></div></div>
+  <div class="rail" id="rail"></div>
+  <div style="padding:0 44px 28px;margin-top:-6px;display:flex;justify-content:flex-end"><div class="cbtn" id="cmp"><svg><use href="#tick"/></svg>Complete</div></div>
+ </div>
+</div>
+
+<!-- HOME (over clip B) -->
+<div class="L" id="s-home">
+ <div class="kin" id="k3" style="top:300px">Out on time.</div>
+</div>
+
+<!-- CTA -->
+<div class="L" id="s-cta">
+ <div class="cta" id="cl" style="top:560px"><img src="logo-dark.svg" style="width:220px;height:220px"></div>
+ <div class="cta" id="cn" style="top:820px;font-family:Inter;font-weight:800;font-size:104px;letter-spacing:-3px">HelloHomeo</div>
+ <div class="cta" id="cu" style="top:960px;font-size:56px;font-weight:600;color:var(--jod)">hellohomeo.in</div>
+ <div class="cta" id="co" style="top:1110px"><span style="display:inline-block;border-radius:999px;background:var(--jade);color:#fff;font-size:50px;font-weight:600;padding:20px 48px">30-day free trial</span></div>
+ <div class="cta" id="co2" style="top:1250px;font-size:42px;color:rgba(255,255,255,.85)">Full access to all features.</div>
+</div>
+
+<div id="cap"><span id="capt"></span></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const P=(t,a,b)=>cl((t-a)/(b-a));
+const qo=x=>1-Math.pow(1-x,5), co=x=>1-Math.pow(1-x,3), ci=x=>x*x*x;
+const bo=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function S(el,o){el=typeof el==='string'?$(el):el;for(const k in o){if(k==='o'){el.style.opacity=o.o;el.style.visibility=o.o<=0.001?'hidden':'visible'}else if(k==='tf')el.style.transform=o.tf;else el.style[k]=o[k]}}
+// glide in/out helper: returns [opacity, dy]
+function gl(t,a,b,dy=120,dur=.5,out=.25){const i=qo(P(t,a,a+dur));const o=ci(P(t,b-out,b));return [i*(1-o), (1-i)*dy - o*40]}
+// timeline (seconds) — retimed to beats in docs/beats.md
+const T={hook:[0,2.315],pain:[2.315,6.935],p1:[6.935,10.405],p2:[10.405,14.435],p3:[14.435,18.475],res:[18.475,21.355],home:[21.355,23.665],cta:[23.665,30]};
+const CAP=[[2.5,6.2,"Clinic's closed… and you're still writing up case sheets."],[6.95,9.75,"Now, just ask Vita: fill the case sheet."],[10.05,13.1,"It drafts each field from the case you documented."],[13.35,15.4,"Untick anything you disagree with."],[15.55,16.8,"Then, Apply."],[17.0,20.0,"Nothing reaches your form until you press Apply."],[21.6,22.9,"And you leave on time."],[23.75,29.68,"HelloHomeo. 30-day free trial, with full access to all features. hellohomeo.in"]];
+const RAIL=['Patient Info','Chief Complaints','History','Physical Exam','Mental State','Investigations','Diagnosis','Prescription'];
+$('rail').innerHTML=RAIL.map((n,i)=>`<div class="rr"><div class="ck" id="rk${i}"><svg style="color:#fff"><use href="#tick"/></svg></div>${n}</div>`).join('');
+function type(el,txt,t,a,cps){const n=Math.floor(cl((t-a)*cps,0,txt.length));$(el).textContent=txt.slice(0,n);return n>=txt.length}
+function hookState(t,tt){ // tt = local time in hook (0..)
+ const chips=[0,1,2,3];
+ chips.forEach(i=>{const x=bo(P(tt,-0.12+i*0.16,0.18+i*0.16));S('hc'+i,{o:cl(x*1.2),tf:`scale(${0.6+0.4*x})`})});
+ const press=P(tt,1.35,1.5), rel=P(tt,1.5,1.62);
+ S('happ',{tf:`scale(${1-0.06*press+0.06*rel})`});
+ const sw=tt>=1.6;
+ $('hrc').style.display=sw?'none':'block'; $('hok').style.display=sw?'block':'none';
+ if(sw){const x=bo(P(tt,1.6,1.9));S('hok',{tf:`scale(${0.94+0.06*x})`,o:1})}
+}
+window.seek=function(t){
+ // background parallax
+ $('dots').style.transform=`translateY(${-t*6}px)`; $('ghost').style.transform=`translateY(${-t*14}px)`;
+ const inClip=(t>=T.pain[0]&&t<T.pain[1])||(t>=T.home[0]&&t<T.home[1]);
+ S('bg',{o:inClip?0:1}); S('ghost',{o:t>=T.cta[0]&&t<29.5?0:1}); S('shade',{o:inClip?1:0});
+ // HOOK (and loop tail 29.55–30 returns to frame-0 state)
+ const loop=t>=29.55;
+ {let o=0,dy=0;
+  if(t<T.hook[1]){o=1-ci(P(t,T.hook[1]-.22,T.hook[1]));dy=-40*ci(P(t,T.hook[1]-.22,T.hook[1]));hookState(t,t)}
+  if(loop){const x=qo(P(t,29.55,29.97));o=x;dy=(1-x)*60;hookState(t,0)}
+  S('s-hook',{o});S('hc',{tf:`translateY(${dy - (t<3?t*7:0)}px) scale(${1+0.012*cl(t/2.3)})`});S('hh',{tf:`translateY(${dy*0.5 - (t<3?t*3:0)}px)`})}
+ // PAIN
+ {const [o]=gl(t,T.pain[0],T.pain[1],0,.35,.25);S('s-pain',{o:t>=T.pain[0]&&t<T.pain[1]?o:0});
+  const a=qo(P(t,2.45,2.85)),b=qo(P(t,4.1,4.5));S('k1',{o:a,tf:`translateY(${(1-a)*60}px)`});S('k2',{o:b,tf:`translateY(${(1-b)*60}px)`})}
+ // P1
+ {const on=t>=T.p1[0]&&t<T.p1[1];const [o,dy]=gl(t,T.p1[0],T.p1[1]);S('s-p1',{o:on?o:0});
+  S('c1',{tf:`translateY(${dy-(t-T.p1[0])*7}px)`});S('h1',{tf:`translateY(${dy*.5-(t-T.p1[0])*3}px)`});
+  const done=type('q','Fill the case sheet',t,7.35,14); S('qc',{o:(!done&&Math.floor(t*4)%2==0)||t<7.35?1:0});
+  const sp=P(t,8.75,8.85),sr=P(t,8.85,9.0); S('sb',{tf:`scale(${1-0.12*sp+0.12*sr})`});
+  const v=qo(P(t,9.05,9.45)); S('vm1',{o:v,tf:`translateY(${(1-v)*30}px)`}); S('tl',{o:0.55+0.45*Math.abs(Math.sin((t-9.05)*4))})}
+ // P2
+ {const on=t>=T.p2[0]&&t<T.p2[1];const [o,dy]=gl(t,T.p2[0],T.p2[1]);S('s-p2',{o:on?o:0});
+  S('c2',{tf:`translateY(${dy-(t-T.p2[0])*7}px)`});S('h2',{tf:`translateY(${dy*.5-(t-T.p2[0])*3}px)`});
+  const ex=t>=12.0; $('p2chips').style.display=ex?'none':'flex'; $('p2rows').style.display=ex?'block':'none'; $('rvb').textContent=ex?'Hide':'Review';
+  [0,1,2,3].forEach(i=>{const x=qo(P(t,12.0+i*0.12,12.4+i*0.12));S('r'+i,{o:ex?x:1,tf:`translateY(${(1-x)*24}px)`})});
+  const off=t>=13.85; $('r3').classList.toggle('off',off); $('r3s').innerHTML=off?'<use href="#x"/>':'<use href="#tick"/>';
+  const pp=bo(P(t,13.85,14.1)); S('r3t',{tf:`scale(${off?0.8+0.2*pp:1})`})}
+ // P3
+ {const on=t>=T.p3[0]&&t<T.p3[1];const [o,dy]=gl(t,T.p3[0],T.p3[1]);S('s-p3',{o:on?o:0});
+  S('c3',{tf:`translateY(${dy-(t-T.p3[0])*7}px)`});S('h3',{tf:`translateY(${dy*.5-(t-T.p3[0])*3}px)`});
+  type('f0t','Anxiety with palpitations.',t,16.25,60);type('f1t','Palpitations worse at night.',t,16.4,60);type('f2t','Anxious; desires company.',t,16.55,60);
+  $('f0').classList.toggle('hl',t>=17.2&&t<18.4);
+  const x=qo(P(t,16.35,16.85)),y=ci(P(t,18.2,18.5)); S('toast',{o:x*(1-y),tf:`translateY(${(1-x)*80}px)`})}
+ // RESULT
+ {const on=t>=T.res[0]&&t<T.res[1];const [o,dy]=gl(t,T.res[0],T.res[1],120,.5,.2);S('s-res',{o:on?o:0});
+  S('c4',{tf:`translateY(${dy-(t-T.res[0])*7}px)`});S('h4',{tf:`translateY(${dy*.5-(t-T.res[0])*3}px)`});
+  let n=5; RAIL.forEach((_,i)=>{const at=i<5?-1:18.95+(i-5)*0.3; const onk=t>=at; if(onk&&i>=5)n=i+1; $('rk'+i).classList.toggle('on',onk); if(i>=5)S('rk'+i,{tf:`scale(${onk?0.8+0.2*bo(P(t,at,at+.25)):1})`})});
+  $('pn').textContent=n; $('pbar').style.width=(n/8*100)+'%';
+  const cp=P(t,20.1,20.2),cr=P(t,20.2,20.35); S('cmp',{tf:`scale(${1-0.06*cp+0.06*cr})`})}
+ // HOME
+ {const on=t>=T.home[0]&&t<T.home[1];const a=qo(P(t,21.5,21.9));S('s-home',{o:on?1:0});S('k3',{o:a,tf:`translateY(${(1-a)*60}px)`})}
+ // CTA
+ {const on=t>=T.cta[0]&&t<29.6; const out=ci(P(t,29.3,29.6));
+  S('s-cta',{o:on?1-out:0}); $('s-cta').style.display=t>=29.65?'none':'block';
+  [['cl',0],['cn',.12],['cu',.24],['co',.5],['co2',.62]].forEach(([id,d])=>{const x=qo(P(t,T.cta[0]+d,T.cta[0]+d+.5));S(id,{o:x,tf:`translateY(${(1-x)*80-(t-T.cta[0])*3}px)`})})}
+ // captions
+ const c=CAP.find(c=>t>=c[0]&&t<c[1]); $('capt').textContent=c?c[2]:''; S('cap',{o:c?1:0});
+};
+window.ready=document.fonts.ready.then(()=>{window.seek(0);return true});
+</script>
+</body></html>

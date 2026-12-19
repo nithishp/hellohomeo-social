@@ -103,3 +103,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-10 | story | Sourced tip (a) | Organon §90: write what you see, not only what they say | 6b1a1de7daef79825d777019 | 2026-12-10-tip-organon-90 | 38 | 0 | 0 | — | — | — | — |
 | 2026-12-11 | carousel | Clinic in Action | Follow-up pre-read | 6b1b6fe98c76380bddaa18b7 | 2026-12-11-follow-up-pre-read | 14 | 7 | 0 | 0 | 0 | 0 | — |
 | 2026-12-11 | story | Carousel teaser | Follow-up pre-read teaser | 6b1b6feca8083ebd2166fa24 | 2026-12-11-follow-up-pre-read | 35 | 1 | 0 | — | — | — | — |
+| 2026-12-12 | reel | Reel: repertory → rubrics → prescription | Symptoms to prescription. One screen. | 6b1cc4d5e4127730e13cd981 | 2026-12-12-symptoms-to-prescription | 76 | 7 | 0 | 0 | 0 | — | — |
+| 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | not published (Buffer status error: "An unknown error has occurred") | — | — | — | — | — | — |

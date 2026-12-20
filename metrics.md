@@ -1,33 +1,34 @@
 # Metrics
 
 ## This week's read
-_Updated Sun 2026-12-13 · window 2026-11-15 to 2026-12-12 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-13 · the 12-11 carousel is 2 days old; the 12-12 reel has no stats yet and is left out._
+_Updated Sun 2026-12-20 · window 2026-11-22 to 2026-12-19 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-20 · the 12-18 carousel is 2 days old; the 12-19 reel and story FAILED in Buffer ("stuck processing") and are left out; the reel was re-scheduled for 12-20 19:00 IST (6b274d00ba690c34a1196a44)._
 
-**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6b011579d9cbb430a118d079, 6b0a4f4170e80ae8f1cd0cd2, 6b138a48440ea314295a9188 and 6b1cc4d5e4127730e13cd981, and for story 6b14d8316f7991d6c50bcded.
+**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6b0a4f4170e80ae8f1cd0cd2, 6b138a48440ea314295a9188, 6b1cc4d5e4127730e13cd981 and (after it posts) 6b274d00ba690c34a1196a44.
 
 **By type (per post, latest Buffer stats):**
-| type | posts | reach | likes | saves | shares | follows |
-|---|---|---|---|---|---|---|
-| reel | 3 (11-21, 11-28, 12-05) | 206 | 8.0 | 3.0 | 3.0 | — |
-| carousel | 12 (11-16 to 12-11) | 19 | 4.8 | 0.7 | 0.5 | 0 |
-| story | 27 (11-15 to 12-11) | 32 | 0.7 | n/a | n/a | — |
+| type | posts | reach | likes | saves | shares | comments | follows |
+|---|---|---|---|---|---|---|---|
+| reel | 3 (11-28, 12-05, 12-12) | 213 | 9.0 | 2.3 | 3.0 | 0.7 | — |
+| carousel | 12 (11-23 to 12-18) | 20 | 6.3 | 0.5 | 0.4 | 0.4 | 0 |
+| story | 26 (11-22 to 12-19) | 34 | 0.7 | n/a | n/a | 0 | — |
+The reel average is one outlier: 12-05 reached 530; 11-28 reached 31 and 12-12 reached 77. Median reel reach 77, still 4× a carousel.
 
 **Carousels by series (4 each):**
-| series | reach | saves | shares | posts (reach) |
-|---|---|---|---|---|
-| Practice & Compliance | 19.2 | 0.5 | 0.8 | rates display 13; expired medicines 19; Schedule K dispensing 27; cure claims 18 |
-| Clinical Reference | 21.8 | 1.0 | 0.2 | Hepar vs Silicea 28; trituration 19; patient vs part modalities 20; Lachesis quiz 20 |
-| Clinic in Action | 17.2 | 0.5 | 0.5 | prescriptions 19; lab reports 16; case-sheet access 23; follow-up pre-read 11 at 2 days |
-All three series sit at 11–28 reach; the gap between them is smaller than the noise. Clinical Reference still leads on saves and now on reach; the Lachesis quiz drew 3 comments, the most on any carousel since October.
+| series | reach | saves | shares | comments | posts (reach) |
+|---|---|---|---|---|---|
+| Practice & Compliance | 22.2 | 0.5 | 0.8 | 0 | expired medicines 21; Schedule K dispensing 29; cure claims 20; medical certificates 19 |
+| Clinical Reference | 20.8 | 0.8 | 0.3 | 1.3 | trituration 21; patient vs part modalities 22; Lachesis quiz 25; aggravation (Organon) 15 |
+| Clinic in Action | 17.0 | 0.3 | 0.3 | 0 | lab reports 18; case-sheet access 25; follow-up pre-read 14; day-end billing close 11 at 2 days |
+The series still sit within a few reach points of each other (noise). Clinical Reference is the only series drawing comments (Lachesis quiz 3, aggravation 2). Clinic in Action is lowest for a second week running.
 
-**Stories by type:** sourced tips 35 reach (4 posts); product moments 32 (4); carousel teasers 32 (12); reel teasers 31 (3); this-or-that 30 (4). Still flat by type, but rising overall: every story from 12-01 on reached 34–41, against 24–33 in late November.
+**Stories by type:** sourced tips 35 (3); product moments 35 (4); this-or-that 35 (4); carousel teasers 35 (12); reel teasers 30 (3, incl. the 12-12 teaser that finally posted late on 12-19 and reached 23). Flat by type; every story since 12-01 reaches 35–44.
 
-**This week's test (one bold question on slide 1, no subtitle):** no lift. The three carousels reached 18, 20 and 11 (avg 16) against 19–23 the week before. The cover isn't what holds carousels back; reach is the ceiling of the current audience.
+**Best:** reel 12-05, the clinic day end-to-end: reach 530, 743 views, 14 likes, 8 shares, 5 saves, 2 comments.
+**Worst:** carousels 12-18 day-end billing close (11 at 2 days) and 12-11 follow-up pre-read (14); reel 11-28 billing & inventory (31).
 
-**Best:** reel 12-05, the clinic day end-to-end: reach 527, 740 views, 8 shares, 5 saves, 2 comments, up from 245 a week ago, so it is still being pushed. Average watch only 3.3 s of 30 s, so the first 3 seconds carry it.
-**Worst:** carousels 11-16 rates display (13) and 12-11 follow-up pre-read (11 at 2 days); reel 11-28 (billing & inventory, 29).
+**Do more of:** reels; they are the only format reaching beyond current followers, and the whole-clinic-day story (12-05) beat the single-feature reels (billing 31, repertory 77). Next Saturday, lead with a broad "your whole day" angle again, and get yesterday's Vita reel out (re-scheduled tonight). For carousels, Clinical Reference quiz / "this or that" formats earn comments; for Clinic in Action, pick tasks with a sharper pain hook than reconciliation chores.
 
-**Do more of:** reels with live captures, ElevenLabs voiceover and music; they reach 10× a carousel and are the only format bringing new viewers. Next Saturday, make frame 1 to 3 s even stronger (avg watch 3.3 s), and see whether the 12-12 reel (same live-capture recipe) repeats 12-05. Drop the slide-1 test; for carousels, try a quiz or "this or that" angle in Clinical Reference again (it drew comments) and keep Practice & Compliance on rules clinics will share.
+**Buffer reliability:** 3 failures in 8 days ("unknown error" on the 12-12 story; "stuck processing" on the 12-19 reel and story, even after a manual Share now). Check Buffer's Queue each evening around 7:05 PM.
 
 Note: Buffer shows a post not made by this routine, 6b1442b0b32aba80411c1060 (video story, 2026-12-05 19:07 IST, reach 46). It isn't in log.md.
 
@@ -104,4 +105,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-11 | carousel | Clinic in Action | Follow-up pre-read | 6b1b6fe98c76380bddaa18b7 | 2026-12-11-follow-up-pre-read | 14 | 7 | 0 | 0 | 0 | 0 | — |
 | 2026-12-11 | story | Carousel teaser | Follow-up pre-read teaser | 6b1b6feca8083ebd2166fa24 | 2026-12-11-follow-up-pre-read | 35 | 1 | 0 | — | — | — | — |
 | 2026-12-12 | reel | Reel: repertory → rubrics → prescription | Symptoms to prescription. One screen. | 6b1cc4d5e4127730e13cd981 | 2026-12-12-symptoms-to-prescription | 76 | 7 | 0 | 0 | 0 | — | — |
-| 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | not published (Buffer status error: "An unknown error has occurred") | — | — | — | — | — | — |
+| 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | 23 (failed on 12-12; posted late on 2026-12-19 20:10 IST after a retry in Buffer) | 0 | 0 | — | — | — | — |
+| 2026-12-13 | story | This or that | Antimonium crudum or Chamomilla? | 6b1e12b874fb1334092c830a | 2026-12-13-this-or-that-ant-crud | 44 | 0 | 0 | — | — | — | — |

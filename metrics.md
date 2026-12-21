@@ -107,3 +107,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-12 | reel | Reel: repertory → rubrics → prescription | Symptoms to prescription. One screen. | 6b1cc4d5e4127730e13cd981 | 2026-12-12-symptoms-to-prescription | 76 | 7 | 0 | 0 | 0 | — | — |
 | 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | 23 (failed on 12-12; posted late on 2026-12-19 20:10 IST after a retry in Buffer) | 0 | 0 | — | — | — | — |
 | 2026-12-13 | story | This or that | Antimonium crudum or Chamomilla? | 6b1e12b874fb1334092c830a | 2026-12-13-this-or-that-ant-crud | 44 | 0 | 0 | — | — | — | — |
+| 2026-12-15 (intended 12-14) | carousel | Practice & Compliance | Medical certificate copies (NCH 2022) | 6b20b545de170f7913c8786f | 2026-12-14-medical-certificate-copies | 20 | 7 | 0 | 0 | 0 | 0 | — |
+| 2026-12-15 | story | Carousel teaser | Medical-certificate teaser | 6b20b535f00666398ba4785b | 2026-12-14-medical-certificate-copies | 38 | 2 | 0 | — | — | — | — |

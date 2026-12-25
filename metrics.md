@@ -112,3 +112,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-16 | carousel | Clinical Reference | Worse after the first dose: aggravation or wrong remedy (Organon) | 6b22076811a78920f862bea5 | 2026-12-16-aggravation-wait-or-change | 17 | 5 | 2 | 0 | 0 | 0 | — |
 | 2026-12-16 | story | Carousel teaser | Aggravation teaser | 6b22076bff6a69206468881b | 2026-12-16-aggravation-wait-or-change | 43 | 0 | 0 | — | — | — | — |
 | 2026-12-17 | story | Product moment | Scribe AI: Hindi to English case sheet | 6b2358719e2b71323a116db4 | 2026-12-17-scribe-hindi-to-case-sheet | 40 | 1 | 0 | — | — | — | — |
+| 2026-12-18 | carousel | Clinic in Action | Day-end billing close | 6b24aa33c0c7ba1de174576e | 2026-12-18-day-end-billing-close | 14 | 4 | 0 | 0 | 0 | 0 | — |
+| 2026-12-18 | story | Carousel teaser | Day-end billing close teaser | 6b24aa3751188606e60f68f2 | 2026-12-18-day-end-billing-close | 40 | 0 | 0 | — | — | — | — |

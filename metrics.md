@@ -114,3 +114,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-17 | story | Product moment | Scribe AI: Hindi to English case sheet | 6b2358719e2b71323a116db4 | 2026-12-17-scribe-hindi-to-case-sheet | 40 | 1 | 0 | — | — | — | — |
 | 2026-12-18 | carousel | Clinic in Action | Day-end billing close | 6b24aa33c0c7ba1de174576e | 2026-12-18-day-end-billing-close | 14 | 4 | 0 | 0 | 0 | 0 | — |
 | 2026-12-18 | story | Carousel teaser | Day-end billing close teaser | 6b24aa3751188606e60f68f2 | 2026-12-18-day-end-billing-close | 40 | 0 | 0 | — | — | — | — |
+| 2026-12-22 (intended 12-19) | story | Reel teaser | Vita autofill reel teaser (failed on 12-19; sent 2026-12-22 20:37 IST via Share now) | 6b25fedda35e6e409d9b541a | 2026-12-19-vita-case-sheet-autofill | 31 | 1 | 0 | — | — | — | — |
+| 2026-12-23 (intended 12-19) | reel | Reel: Vita autofilling a case sheet | Vita drafts. You approve. (failed on 12-19; sent 2026-12-23 18:21 IST; 25 views; avg watch 2.15 s of 30 s) | 6b25fee5a35e6e409d9b541f | 2026-12-19-vita-case-sheet-autofill | 17 | 1 | 0 | 0 | 0 | — | — |

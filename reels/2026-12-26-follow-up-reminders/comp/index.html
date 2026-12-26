@@ -1,0 +1,261 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+:root{--ink:#070C1F;--jade:#10B880;--jd:#06805A;--jod:#5FD6AC;--tint:#E8F8F1;--txt:#0B1220;--muted:#6A7385;--amb:#B45309;--ambl:#FFF7E8;--ambb:#F5C77E;--red:#DC2626}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+body{font-family:Poppins;color:#fff;position:relative}
+.L{position:absolute;inset:0}
+#bg{background:var(--ink);overflow:hidden}
+#dots{position:absolute;left:-200px;top:-200px;width:1480px;height:2600px;background-image:radial-gradient(rgba(95,214,172,.10) 2px,transparent 2.5px);background-size:48px 48px}
+#ghost{position:absolute;left:150px;width:860px;height:980px;top:470px;border-radius:40px;background:rgba(95,214,172,.05);border:2px solid rgba(95,214,172,.10)}
+#shade{background:linear-gradient(180deg,rgba(7,12,31,.9) 0%,rgba(7,12,31,.5) 24%,rgba(7,12,31,0) 40%,rgba(7,12,31,0) 60%,rgba(7,12,31,.75) 77%,rgba(7,12,31,.9) 100%)}
+.head{position:absolute;left:72px;right:72px;top:250px;font-family:Inter;font-weight:800;font-size:88px;line-height:1.04;letter-spacing:-2.5px}
+.head .a{color:var(--jade)}
+.kin{position:absolute;left:72px;right:72px;font-family:Inter;font-weight:800;font-size:104px;letter-spacing:-3px;line-height:1.02;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.card{position:absolute;left:72px;width:936px;background:#fff;border-radius:32px;color:var(--txt);box-shadow:0 40px 80px -45px rgba(8,58,44,.5),0 0 0 2px rgba(16,184,128,.18);overflow:hidden}
+
+.toast{position:absolute;left:92px;right:92px;min-height:112px;border-radius:24px;background:#D9F4E8;border:2px solid #9fe3c8;color:#0B5F45;display:flex;align-items:center;gap:20px;padding:20px 30px;font-size:35px;font-weight:500;line-height:1.3;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.toast svg{width:46px;height:46px;flex:none}
+#cap{position:absolute;left:72px;right:72px;top:1460px;display:flex;justify-content:center}
+#cap span{background:rgba(7,12,31,.84);border-radius:18px;padding:14px 26px;font-weight:500;font-size:42px;line-height:1.35;text-align:center;max-width:936px;color:#fff}
+.cta{position:absolute;left:0;right:0;text-align:center}
+/* follow-up modal (consultation page.jsx) */
+.mp{padding:40px 44px 44px}
+.mt{display:flex;align-items:center;gap:22px}
+.mi{width:76px;height:76px;border-radius:20px;background:#E3F6EE;color:#0B7A56;display:flex;align-items:center;justify-content:center}
+.mi svg{width:42px;height:42px}
+.mtt{font-family:Poppins;font-weight:600;font-size:48px;color:var(--txt)}
+.ms{font-size:34px;color:var(--muted);line-height:1.4;margin:14px 0 30px}
+.ms b{color:var(--txt);font-weight:500}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.lb{font-size:32px;font-weight:500;color:var(--muted);margin-bottom:12px}
+.in{height:100px;border-radius:22px;background:#F4F6FA;border:3px solid #E3E8F0;display:flex;align-items:center;padding:0 26px;font-size:38px;color:var(--txt);gap:10px}
+.in .ph{color:#8A93A6}
+.in.fo{border-color:rgba(16,184,128,.6);box-shadow:0 0 0 6px rgba(16,184,128,.15)}
+.in svg{width:36px;height:36px;margin-left:auto;color:#3B4658;flex:none}
+.ta{height:150px;align-items:flex-start;padding-top:24px;line-height:1.3}
+.mb{display:flex;gap:22px;margin-top:34px}
+.bt{flex:1;height:100px;border-radius:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:35px;font-weight:500}
+.bt svg{width:36px;height:36px}
+.bc{background:#F0F3FA;color:#3B4658}
+.bs{background:linear-gradient(90deg,#10B880,#0d9488);color:#fff}
+.bs.dis{opacity:.5}
+.caret{display:inline-block;width:3px;height:42px;background:var(--jade);vertical-align:-7px;margin-left:2px}
+.chipr{display:flex;flex-direction:column;gap:16px;margin-top:26px}
+.rchip{display:flex;align-items:center;gap:16px;font-size:35px;font-weight:500;color:#0B7A56;background:rgba(16,184,128,.12);border:2px solid rgba(16,184,128,.35);border-radius:18px;padding:14px 22px}
+.rchip i{width:46px;height:46px;border-radius:50%;background:var(--jade);display:flex;align-items:center;justify-content:center;flex:none}
+.rchip i svg{width:28px;height:28px;color:#fff}
+/* time picker popover (components/ui/TimePicker.jsx) */
+.tp{position:absolute;width:470px;border-radius:30px;background:#1E293B;border:2px solid #334155;padding:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.tph{border-radius:20px;background:#0F172A;text-align:center;font-family:Inter;font-weight:700;font-size:46px;color:#34D399;padding:16px 0}
+.tpc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:18px}
+.tpl{text-align:center;font-size:22px;font-weight:600;color:#94A3B8;letter-spacing:1.5px;margin-bottom:8px}
+.tpo{height:66px;display:flex;align-items:center;justify-content:center;font-size:32px;color:#CBD5E1;border-radius:14px}
+.tpo.on{background:#10B880;color:#fff;font-weight:600}
+.tpd{margin-top:18px;height:80px;border-radius:18px;background:linear-gradient(90deg,#10B880,#0d9488);display:flex;align-items:center;justify-content:center;gap:12px;font-size:34px;font-weight:600}
+.tpd svg{width:32px;height:32px}
+/* chat */
+.wh{display:flex;align-items:center;gap:22px;padding:26px 34px;background:#075E54;color:#fff}
+.wa{width:78px;height:78px;border-radius:50%;background:linear-gradient(150deg,#12C088,#06805A);display:flex;align-items:center;justify-content:center;flex:none}
+.wa svg{width:40px;height:40px}
+.wn{font-weight:600;font-size:40px}.wsub{font-size:28px;opacity:.8}
+.wb{height:700px;background:#ECE5DD;position:relative;overflow:hidden}
+.feed{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;display:flex;flex-direction:column;gap:20px}
+.bb{max-width:800px;border-radius:24px;padding:20px 26px 14px;font-size:34px;line-height:1.36;color:#111B21;box-shadow:0 2px 2px rgba(0,0,0,.08);white-space:pre-line}
+.bb.in2{background:#fff;border-top-left-radius:6px}
+.bb.out{background:#D9FDD3;margin-left:auto;border-top-right-radius:6px}
+.bb b{font-weight:600}.bb em{color:#54656F}
+.bb .ts{display:block;text-align:right;font-size:24px;color:#667781;margin-top:4px}
+.day{align-self:center;font-size:26px;color:#54656F;background:#fff;border-radius:12px;padding:6px 18px}
+/* appointments */
+.ah{padding:34px 40px 10px}.aht{font-family:Inter;font-weight:800;font-size:58px;letter-spacing:-1.5px}.ahs{font-size:31px;color:var(--muted)}
+.ap{display:flex;gap:24px;align-items:flex-start;margin:14px 30px;padding:20px 24px;border-radius:24px;border:2px solid #E9EDF3;border-left:8px solid #F59E0B}
+.ad{width:88px;flex:none;border-radius:18px;background:var(--tint);text-align:center;padding:10px 0;color:#0B7A56}
+.ad b{display:block;font-family:Inter;font-weight:800;font-size:38px}.ad span{font-size:22px;font-weight:600}
+.an{font-weight:600;font-size:38px}.ar{font-size:30px;color:var(--muted);margin:2px 0 10px}
+.tg2{display:inline-block;font-size:26px;font-weight:600;color:#0B7A56;background:#E3F6EE;border-radius:10px;padding:4px 14px}
+.tg3{display:inline-block;font-size:26px;font-weight:600;color:#4F46E5;background:#EEF2FF;border-radius:10px;padding:4px 14px}
+.at{font-size:30px;color:#3B4658;margin-top:10px}
+.pd{margin-left:auto;font-size:26px;font-weight:600;color:#B45309;white-space:nowrap}
+.pd.ok{color:#0B7A56}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M3.5 10h17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-5 5 10 2.5-5H21" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="okc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#10B880"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<div class="L" id="bg"><div id="dots"></div><div id="ghost"></div></div>
+<div class="L" id="shade" style="opacity:0"></div>
+
+<div class="L" id="s-hook">
+ <div class="head" id="hh">Reminders go out<br><span class="a">on their own.</span></div>
+ <div class="card" id="hc" style="top:560px"><div class="mp"><div class="mt"><div class="mi"><svg><use href="#cal"/></svg></div><div class="mtt">Schedule Follow-up</div></div>
+<div class="ms">Book the next visit for <b>Meera Nair</b>. They will get a confirmation and reminders automatically.</div>
+<div class="g2"><div><div class="lb">Date</div><div class="in" id="hd"><span id="hdt"></span><svg><use href="#cal"/></svg></div></div>
+<div><div class="lb">Time</div><div class="in" id="ht"><span id="htt"></span><span class="caret" id="htc"></span><svg><use href="#clock"/></svg></div></div></div>
+<div class="lb" style="margin-top:28px">Reason / notes <span style="font-weight:400;color:#8A93A6">(optional)</span></div>
+<div class="in ta" id="hr"><span id="hrt"></span></div>
+<div class="mb"><div class="bt bc">Cancel</div><div class="bt bs" id="hb"><svg><use href="#cal"/></svg>Schedule Follow-up</div></div><div class="chipr"><div class="rchip" id="hq0"><i><svg><use href="#tick"/></svg></i>WhatsApp reminder · 24 h before</div><div class="rchip" id="hq1"><i><svg><use href="#tick"/></svg></i>WhatsApp reminder · 1 h before</div></div></div></div>
+</div>
+
+<div class="L" id="s-pain">
+ <div class="kin" id="k1" style="top:300px">11:30.</div>
+ <div class="kin" id="k2" style="top:420px;color:var(--jod)">An empty chair.</div>
+</div>
+
+<div class="L" id="s-p1">
+ <div class="head" id="h1">Book it<br><span class="a">before they leave.</span></div>
+ <div class="card" id="c1" style="top:560px;overflow:visible"><div class="mp"><div class="mt"><div class="mi"><svg><use href="#cal"/></svg></div><div class="mtt">Schedule Follow-up</div></div>
+<div class="ms">Book the next visit for <b>Meera Nair</b>. They will get a confirmation and reminders automatically.</div>
+<div class="g2"><div><div class="lb">Date</div><div class="in" id="md"><span id="mdt"></span><svg><use href="#cal"/></svg></div></div>
+<div><div class="lb">Time</div><div class="in" id="mt"><span id="mtt"></span><span class="caret" id="mtc"></span><svg><use href="#clock"/></svg></div></div></div>
+<div class="lb" style="margin-top:28px">Reason / notes <span style="font-weight:400;color:#8A93A6">(optional)</span></div>
+<div class="in ta" id="mr"><span id="mrt"></span></div>
+<div class="mb"><div class="bt bc">Cancel</div><div class="bt bs" id="mb"><svg><use href="#cal"/></svg>Schedule Follow-up</div></div></div>
+  <div class="tp" id="tp" style="left:466px;top:440px">
+   <div class="tph" id="tph">09:00 AM</div>
+   <div class="tpc"><div><div class="tpl">HOUR</div><div id="tpH"></div></div><div><div class="tpl">MIN</div><div id="tpM"></div></div><div><div class="tpl">AM/PM</div><div class="tpo on">AM</div><div class="tpo">PM</div></div></div>
+   <div class="tpd" id="tpd"><svg><use href="#tick"/></svg>Done</div>
+  </div>
+ </div>
+ <div class="toast" id="t1" style="top:1330px"><svg><use href="#okc"/></svg><span>Follow-up scheduled - patient notified 🎉</span></div>
+</div>
+
+<div class="L" id="s-p2">
+ <div class="head" id="h2">A day before.<br><span class="a">And an hour before.</span></div>
+ <div class="card" id="c2" style="top:560px">
+  <div class="wh"><div class="wa"><svg><use href="#pulse"/></svg></div><div><div class="wn">Hello Homeo</div><div class="wsub">WhatsApp · to Meera</div></div></div>
+  <div class="wb"><div class="feed" id="feed2">
+   <div class="day" id="d1">FRIDAY</div>
+   <div class="bb in2" id="w1"><b>⏰ Appointment Reminder</b>
+
+Hi Meera, this is a reminder that you have an appointment <b>tomorrow</b>.
+
+📅 <b>Date:</b> Sat, 2 Jan 2027
+🕐 <b>Time:</b> 11:30 AM
+<em>Reply "status" for details or "reschedule" to change the time.</em><span class="ts">11:30 am</span></div>
+   <div class="day" id="d2">SATURDAY</div>
+   <div class="bb in2" id="w2"><b>⏰ Appointment in 1 Hour</b>
+
+Hi Meera, your appointment is in <b>1 hour</b> at <b>11:30 AM</b>.
+
+📍 Please make your way to the clinic.<span class="ts">10:30 am</span></div>
+  </div></div>
+ </div>
+</div>
+
+<div class="L" id="s-p3">
+ <div class="head" id="h3">Can't come?<br><span class="a">They reschedule.</span></div>
+ <div class="card" id="c3" style="top:560px">
+  <div class="wh"><div class="wa"><svg><use href="#pulse"/></svg></div><div><div class="wn">Hello Homeo</div><div class="wsub">WhatsApp · to Meera</div></div></div>
+  <div class="wb"><div class="feed" id="feed3">
+   <div class="bb in2"><b>⏰ Appointment Reminder</b>
+
+Hi Meera, this is a reminder that you have an appointment <b>tomorrow</b>.
+<em>Reply "status" for details or "reschedule" to change the time.</em><span class="ts">11:30 am</span></div>
+   <div class="bb out" id="x1">reschedule<span class="ts">11:42 am ✓✓</span></div>
+   <div class="bb in2" id="x2">📅 Please enter your preferred new date in <b>DD/MM/YYYY</b> format.<span class="ts">11:42 am</span></div>
+   <div class="bb out" id="x3">05/01/2027<span class="ts">11:43 am ✓✓</span></div>
+   <div class="bb in2" id="x4"><b>✅ Appointment Rescheduled!</b>
+
+Your appointment has been moved to <b>05/01/2027</b> at <b>11:30 AM</b>.
+
+Our team will review the change and confirm shortly.<span class="ts">11:43 am</span></div>
+  </div></div>
+ </div>
+</div>
+
+<div class="L" id="s-res">
+ <div class="head" id="h4">Every follow-up,<br><span class="a">on the list.</span></div>
+ <div class="card" id="c4" style="top:560px">
+  <div class="ah"><div class="aht">My appointments</div><div class="ahs">Every consultation assigned to you.</div></div>
+  <div class="ap" id="a0"><div class="ad"><b>5</b><span>JAN</span></div><div style="flex:1"><div style="display:flex"><div class="an">Meera Nair</div><div class="pd" id="a0s">• Pending</div></div><div class="ar">Follow-up: Review response to remedy</div><span class="tg2">Follow-up</span><div class="at">Tue, 5 Jan, 2027 · 11:30 am</div></div></div>
+  <div class="ap" id="a1" style="margin-bottom:28px"><div class="ad"><b>6</b><span>JAN</span></div><div style="flex:1"><div style="display:flex"><div class="an">Rohan Menon</div><div class="pd">• Pending</div></div><div class="ar">Follow-up: frequent wheezing an…</div><span class="tg2">Follow-up</span><div class="at">Wed, 6 Jan, 2027 · 04:00 pm</div></div></div>
+  </div>
+</div>
+
+<div class="L" id="s-home"><div class="kin" id="k3" style="top:300px">Home on time.</div></div>
+
+<div class="L" id="s-cta">
+ <div class="cta" id="cl" style="top:560px"><img src="logo-dark.svg" style="width:220px;height:220px"></div>
+ <div class="cta" id="cn" style="top:820px;font-family:Inter;font-weight:800;font-size:104px;letter-spacing:-3px">HelloHomeo</div>
+ <div class="cta" id="cu" style="top:960px;font-size:56px;font-weight:600;color:var(--jod)">hellohomeo.in</div>
+ <div class="cta" id="co" style="top:1110px"><span style="display:inline-block;border-radius:999px;background:var(--jade);color:#fff;font-size:50px;font-weight:600;padding:20px 48px">30-day free trial</span></div>
+ <div class="cta" id="co2" style="top:1250px;font-size:42px;color:rgba(255,255,255,.85)">Full access to all features.</div>
+</div>
+
+<div id="cap"><span id="capt"></span></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const P=(t,a,b)=>cl((t-a)/(b-a));
+const qo=x=>1-Math.pow(1-x,5), ci=x=>x*x*x;
+const bo=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function S(el,o){el=typeof el==='string'?$(el):el;for(const k in o){if(k==='o'){el.style.opacity=o.o;el.style.visibility=o.o<=0.001?'hidden':'visible'}else if(k==='tf')el.style.transform=o.tf;else el.style[k]=o[k]}}
+function gl(t,a,b,dy=120,dur=.5,out=.25){const i=qo(P(t,a,a+dur));const o=ci(P(t,b-out,b));return [i*(1-o),(1-i)*dy-o*40]}
+const T={hook:[0,2.315],pain:[2.315,6.925],p1:[6.925,10.975],p2:[10.975,14.435],p3:[14.435,19.045],res:[19.045,21.355],home:[21.355,23.665],cta:[23.665,30]};
+const CAP=[[2.45,6.8,"11:30… an empty chair. The patient simply forgot."],[7.0,10.95,"In HelloHomeo, book the follow-up right from the consultation."],[11.05,15.2,"A WhatsApp reminder goes out a day before… and an hour before."],[15.3,19.2,"Can't make it? They reply \"reschedule\", and choose a new date."],[19.25,23.1,"No register. No reminder calls. You leave on time."],[23.75,29.6,"HelloHomeo. 30-day free trial, with full access to all features. hellohomeo.in"]];
+$('tpH').innerHTML=['09','10','11'].map(h=>`<div class="tpo" id="H${h}">${h}</div>`).join('');
+$('tpM').innerHTML=['20','25','30'].map(m=>`<div class="tpo" id="M${m}">${m}</div>`).join('');
+function type(el,txt,t,a,cps){const n=Math.floor(cl((t-a)*cps,0,txt.length));$(el).textContent=txt.slice(0,n);return n}
+const DATE='02/01/2027',TIME='11:30 AM',RSN='Review response to remedy';
+function hookState(tt){
+ $('hdt').textContent=DATE; $('hrt').textContent=RSN;
+ const n=type('htt',TIME,tt,-0.1,11); S('htc',{o:n<TIME.length?1:0}); $('ht').classList.toggle('fo',tt<0.85);
+ const pr=P(tt,0.95,1.05),rl=P(tt,1.05,1.2); S('hb',{tf:`scale(${1-0.06*pr+0.06*rl})`});
+ [0,1].forEach(i=>{const x=bo(P(tt,1.25+i*0.28,1.55+i*0.28));S('hq'+i,{o:cl(x*1.3),tf:`translateX(${(1-x)*-40}px) scale(${0.85+0.15*x})`})});
+}
+function feed(id,items,t){ // items: [el,time]; bubbles appear with pop, feed bottom-anchored so it scrolls
+ items.forEach(([e,a])=>{const on=t>=a; $(e).style.display=on?'':'none'; if(on){const x=bo(P(t,a,a+.3)); S(e,{o:cl(x*1.4),tf:`scale(${0.9+0.1*x})`})}});
+}
+window.seek=function(t){
+ $('dots').style.transform=`translateY(${-t*6}px)`; $('ghost').style.transform=`translateY(${-t*14}px)`;
+ const inClip=(t>=T.pain[0]&&t<T.pain[1])||(t>=T.home[0]&&t<T.home[1]);
+ S('bg',{o:inClip?0:1}); S('ghost',{o:t>=T.cta[0]&&t<29.5?0:1}); S('shade',{o:inClip?1:0});
+ const loop=t>=29.55;
+ {let o=0,dy=0;
+  if(t<T.hook[1]){o=1-ci(P(t,T.hook[1]-.22,T.hook[1]));dy=-40*ci(P(t,T.hook[1]-.22,T.hook[1]));hookState(t)}
+  if(loop){const x=qo(P(t,29.55,29.97));o=x;dy=(1-x)*60;hookState(0)}
+  S('s-hook',{o});S('hc',{tf:`translateY(${dy-(t<3?t*7:0)}px) scale(${1+0.012*cl(t/2.3)})`});S('hh',{tf:`translateY(${dy*.5-(t<3?t*3:0)}px)`})}
+ {const [o]=gl(t,T.pain[0],T.pain[1],0,.35,.25);S('s-pain',{o:t>=T.pain[0]&&t<T.pain[1]?o:0});
+  const a=qo(P(t,2.45,2.85)),b=qo(P(t,3.6,4.0));S('k1',{o:a,tf:`translateY(${(1-a)*60}px)`});S('k2',{o:b,tf:`translateY(${(1-b)*60}px)`})}
+ {const on=t>=T.p1[0]&&t<T.p1[1];const [o,dy]=gl(t,T.p1[0],T.p1[1]);S('s-p1',{o:on?o:0});
+  S('c1',{tf:`translateY(${dy-(t-T.p1[0])*7}px)`});S('h1',{tf:`translateY(${dy*.5-(t-T.p1[0])*3}px)`});
+  const dd=t>=7.55; $('mdt').innerHTML=dd?DATE:'<span class="ph">dd/mm/yyyy</span>'; $('md').classList.toggle('fo',t>=7.25&&t<7.9);
+  const tpOn=t>=7.95&&t<8.85; const tpx=qo(P(t,7.95,8.15)),tpo=ci(P(t,8.75,8.85)); S('tp',{o:tpOn?tpx*(1-tpo):0,tf:`translateY(${(1-tpx)*-20}px) scale(${0.96+0.04*tpx})`});
+  const hs=t>=8.25?'11':'09', ms=t>=8.5?'30':'00';
+  ['09','10','11'].forEach(h=>$('H'+h).classList.toggle('on',h===hs)); ['20','25','30'].forEach(m=>$('M'+m).classList.toggle('on',m===ms));
+  $('tph').textContent=`${hs}:${ms} AM`; const dp=P(t,8.68,8.75); S('tpd',{tf:`scale(${1-0.05*dp})`});
+  $('mt').classList.toggle('fo',t>=7.95&&t<8.85); $('mtt').innerHTML=t>=8.8?TIME:'<span class="ph">Pick time</span>'; S('mtc',{o:0});
+  const rn=type('mrt',RSN,t,9.0,55); $('mr').classList.toggle('fo',t>=8.95&&t<9.6); if(t<9.04)$('mrt').innerHTML='<span class="ph">Review response to remedy, repeat labs, etc.</span>';
+  $('mb').classList.toggle('dis',t<8.8); const pr=P(t,9.65,9.75),rl=P(t,9.75,9.9); S('mb',{tf:`scale(${1-0.06*pr+0.06*rl})`});
+  const x=qo(P(t,9.85,10.3)),y=ci(P(t,10.75,10.975)); S('t1',{o:x*(1-y),tf:`translateY(${(1-x)*80}px)`})}
+ {const on=t>=T.p2[0]&&t<T.p2[1];const [o,dy]=gl(t,T.p2[0],T.p2[1]);S('s-p2',{o:on?o:0});
+  S('c2',{tf:`translateY(${dy-(t-T.p2[0])*7}px)`});S('h2',{tf:`translateY(${dy*.5-(t-T.p2[0])*3}px)`});
+  feed('feed2',[['d1',11.0],['w1',11.25],['d2',12.85],['w2',13.0]],t)}
+ {const on=t>=T.p3[0]&&t<T.p3[1];const [o,dy]=gl(t,T.p3[0],T.p3[1]);S('s-p3',{o:on?o:0});
+  S('c3',{tf:`translateY(${dy-(t-T.p3[0])*7}px)`});S('h3',{tf:`translateY(${dy*.5-(t-T.p3[0])*3}px)`});
+  feed('feed3',[['x1',15.6],['x2',16.25],['x3',16.95],['x4',17.6]],t)}
+ {const on=t>=T.res[0]&&t<T.res[1];const [o,dy]=gl(t,T.res[0],T.res[1],120,.5,.2);S('s-res',{o:on?o:0});
+  S('c4',{tf:`translateY(${dy-(t-T.res[0])*7}px)`});S('h4',{tf:`translateY(${dy*.5-(t-T.res[0])*3}px)`});
+  [0,1].forEach(i=>{const x=qo(P(t,19.1+i*.12,19.55+i*.12));S('a'+i,{o:x,tf:`translateY(${(1-x)*50}px)`})});
+  const hl=bo(P(t,19.9,20.2)); S('a0',{boxShadow:t>=19.9?`0 0 0 ${8*hl}px rgba(16,184,128,.18)`:'none',borderColor:t>=19.9?'#10B880':'#E9EDF3'})}
+ {const on=t>=T.home[0]&&t<T.home[1];const a=qo(P(t,21.5,21.9));S('s-home',{o:on?1:0});S('k3',{o:a,tf:`translateY(${(1-a)*60}px)`})}
+ {const on=t>=T.cta[0]&&t<29.6; const out=ci(P(t,29.3,29.6));
+  S('s-cta',{o:on?1-out:0}); $('s-cta').style.display=t>=29.65?'none':'block';
+  [['cl',0],['cn',.12],['cu',.24],['co',.5],['co2',.62]].forEach(([id,d])=>{const x=qo(P(t,T.cta[0]+d,T.cta[0]+d+.5));S(id,{o:x,tf:`translateY(${(1-x)*80-(t-T.cta[0])*3}px)`})})}
+ const c=CAP.find(c=>t>=c[0]&&t<c[1]); $('capt').textContent=c?c[2]:''; S('cap',{o:c?1:0});
+};
+window.ready=document.fonts.ready.then(()=>{window.seek(0);return true});
+</script></body></html>

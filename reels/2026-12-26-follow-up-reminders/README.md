@@ -1,0 +1,6 @@
+# 2026-W52 Reel — Reminders go out on their own. (follow-ups & reminders)
+30 s, 1080×1920, 30 fps. 11:30, an empty chair → book the follow-up from the consultation → WhatsApp reminder a day before and an hour before → the patient replies "reschedule" → the follow-up is on the list → home on time.
+- comp/index.html: deterministic composition (`seek(t)`). Serve comp/ on :8765 and run `node render.js range ../out/frames 0 30 30`. comp/story.html is the story teaser.
+- tools/compose.sh: ink base + Higgsfield clip A (reel 2.315–6.925) and clip B (src 0.6 → reel 21.355–23.665), overlay frames and the mix.
+- Audio: ElevenLabs VO take 1 (eleven_v4, Amit) placed by phrase on the beat grid (tools/mix.py); ElevenLabs music (eleven_music_v2_5) ducked under the VO; ElevenLabs whoosh + chime, local tick + pop; −14.3 LUFS, −1.2 dBTP.
+- Footage: CAPTURED live 2026-12-26 (demo-clinic doctor, seeded --reset; completed consultation of a seeded patient, read-only; all non-GET API calls stubbed incl. the follow-up POST; tour stubbed; names/phones/emails pseudonymised from the doctor appointments roster before saving). UI rebuilt in HTML to match the captures; WhatsApp messages use the exact template text in lib/whatsapp/templates.js.

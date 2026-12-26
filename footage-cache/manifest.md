@@ -25,3 +25,8 @@ Note: 2026-12-05 roster came from /api/doctor/appointments (admin roster 401 for
 | 2026-12-12/repertory-sheet-remedy-analysis.png | Repertory Sheet with 3 rubrics (THROAT - PAIN - left - sore; GENERALS - WAKING - after - agg.; EXTERNAL THROAT - CLOTHING agg.) → Remedy Analysis lach. 100% (score 10), kali-bi. 100% (3), crot-h. 67% (5) | 2026-12-12 |
 | 2026-12-12/prescription-items.png | Consultation → Prescription Items panel only (Medication 1, inventory search, dosage/frequency/duration fields); patient header and rail cropped out | 2026-12-12 |
 Note: 2026-12-12 roster came from /api/doctor/appointments (admin roster 401 for the doctor). The full consultation page was NOT cached (patient ID and avatar initial visible); only the Prescription Items crop.
+| 2026-12-26/followup-modal-filled.png | Consultation → Schedule Follow-up dialog (cropped to the dialog): date, 11:30 AM, "Review response to remedy"; patient name is a pseudonym | 2026-12-26 |
+| 2026-12-26/followup-timepicker-1130.png | Same dialog with the TimePicker open at 11:30 AM (5-minute steps, Done) | 2026-12-26 |
+| 2026-12-26/followup-toast.png | Toast "Follow-up scheduled - patient notified 🎉" (follow-up POST was stubbed; nothing booked) | 2026-12-26 |
+| 2026-12-26/doctor-appointments.png | Doctor portal → My appointments (96 total; Follow-up/Chronic tags, Pending, Start); names pseudonymised, phones replaced with +91 90000 00000 | 2026-12-26 |
+Note: 2026-12-26 roster came from /api/doctor/appointments (admin roster 401 for the doctor). Capture used a completed (read-only) consultation of a seeded patient, not d45fa349… and not the protected patient. The full consultation page was NOT cached (it shows a street address not in the roster).

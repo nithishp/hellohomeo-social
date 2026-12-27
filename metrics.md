@@ -1,34 +1,36 @@
 # Metrics
 
 ## This week's read
-_Updated Sun 2026-12-20 · window 2026-11-22 to 2026-12-19 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-20 · the 12-18 carousel is 2 days old; the 12-19 reel and story FAILED in Buffer ("stuck processing") and are left out; the reel was re-scheduled for 12-20 19:00 IST (6b274d00ba690c34a1196a44)._
+_Updated Sun 2026-12-27 · window 2026-11-29 to 2026-12-26 (4 weeks) · Buffer's latest per-post stats, refreshed 2026-12-27 01:44 UTC · items from 12-21 on are under 7 days old (12-26 reel and story: 1 day), so their numbers will still grow._
 
-**Follows:** still unrankable. Buffer shows 0 follows for every carousel and gives no figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6b0a4f4170e80ae8f1cd0cd2, 6b138a48440ea314295a9188, 6b1cc4d5e4127730e13cd981 and (after it posts) 6b274d00ba690c34a1196a44.
+**Follows:** still unrankable. Buffer shows 0 follows for all 12 carousels and gives no follows figure for reels or stories. Owner: fill follows from Instagram (post → View insights → Follows) for reels 6b138a48440ea314295a9188, 6b1cc4d5e4127730e13cd981, 6b274d00ba690c34a1196a44, 6b25fee5a35e6e409d9b541f, 6b2f3959b240e18b87c6ca8c.
 
 **By type (per post, latest Buffer stats):**
 | type | posts | reach | likes | saves | shares | comments | follows |
 |---|---|---|---|---|---|---|---|
-| reel | 3 (11-28, 12-05, 12-12) | 213 | 9.0 | 2.3 | 3.0 | 0.7 | — |
-| carousel | 12 (11-23 to 12-18) | 20 | 6.3 | 0.5 | 0.4 | 0.4 | 0 |
-| story | 26 (11-22 to 12-19) | 34 | 0.7 | n/a | n/a | 0 | — |
-The reel average is one outlier: 12-05 reached 530; 11-28 reached 31 and 12-12 reached 77. Median reel reach 77, still 4× a carousel.
+| reel | 5 (12-05, 12-12, 12-20, 12-23, 12-26) | 138 (median 36) | 7.0 | 1.0 | 1.6 | 0.4 | — |
+| carousel | 12 (11-30 to 12-25) | 19.2 | 6.0 | 0.2 | 0.2 | 0.5 | 0 |
+| story | 27 (11-29 to 12-26) | 37.1 | 0.7 | n/a | n/a | 0 | — |
+The reel average is all 12-05 (reach 530). Without it the four later reels reach 79, 36, 20 and 25: no better than a story. Two of those four are the same Vita reel, which ended up posted twice (12-20 re-schedule and the original on 12-23).
 
 **Carousels by series (4 each):**
 | series | reach | saves | shares | comments | posts (reach) |
 |---|---|---|---|---|---|
-| Practice & Compliance | 22.2 | 0.5 | 0.8 | 0 | expired medicines 21; Schedule K dispensing 29; cure claims 20; medical certificates 19 |
-| Clinical Reference | 20.8 | 0.8 | 0.3 | 1.3 | trituration 21; patient vs part modalities 22; Lachesis quiz 25; aggravation (Organon) 15 |
-| Clinic in Action | 17.0 | 0.3 | 0.3 | 0 | lab reports 18; case-sheet access 25; follow-up pre-read 14; day-end billing close 11 at 2 days |
-The series still sit within a few reach points of each other (noise). Clinical Reference is the only series drawing comments (Lachesis quiz 3, aggravation 2). Clinic in Action is lowest for a second week running.
+| Practice & Compliance | 20.8 | 0.3 | 0.3 | 0.3 | Schedule K dispensing 29; cure claims 20; medical certificates 20; patient-data breach 14 (6 days) |
+| Clinical Reference | 21.2 | 0.3 | 0 | 1.3 | patient vs part modalities 22; Lachesis quiz 25; aggravation 17; Aconite vs Belladonna 21 (4 days) |
+| Clinic in Action | 15.8 | 0.3 | 0.3 | 0 | case-sheet access 25; follow-up pre-read 14; day-end billing close 14; dispensing checks 10 (2 days) |
+Clinic in Action is lowest for a third week running and is falling (25 → 14 → 14 → 10). Clinical Reference is the only series drawing comments (Lachesis quiz 3, aggravation 2). Carousel reach is drifting down overall (Nov 29 avg ~25, last two weeks ~16).
 
-**Stories by type:** sourced tips 35 (3); product moments 35 (4); this-or-that 35 (4); carousel teasers 35 (12); reel teasers 30 (3, incl. the 12-12 teaser that finally posted late on 12-19 and reached 23). Flat by type; every story since 12-01 reaches 35–44.
+**Stories by type:** sourced tips 39 (3); product moments 39 (4); this-or-that 38 (4); carousel teasers 37 (12); reel teasers 34 (4). Flat: every story reaches 26–44. Stories now out-reach every carousel and every reel except 12-05.
 
 **Best:** reel 12-05, the clinic day end-to-end: reach 530, 743 views, 14 likes, 8 shares, 5 saves, 2 comments.
-**Worst:** carousels 12-18 day-end billing close (11 at 2 days) and 12-11 follow-up pre-read (14); reel 11-28 billing & inventory (31).
+**Worst:** carousel 12-25 dispensing checks (10 at 2 days); reel 12-23 Vita duplicate (20); carousels 12-11 follow-up pre-read and 12-18 day-end billing close (14 each).
 
-**Do more of:** reels; they are the only format reaching beyond current followers, and the whole-clinic-day story (12-05) beat the single-feature reels (billing 31, repertory 77). Next Saturday, lead with a broad "your whole day" angle again, and get yesterday's Vita reel out (re-scheduled tonight). For carousels, Clinical Reference quiz / "this or that" formats earn comments; for Clinic in Action, pick tasks with a sharper pain hook than reconciliation chores.
+**Do more of:** Clinical Reference quizzes and "this or that" pairs (the only carousels drawing comments). Next Saturday's reel should go back to the broad "your whole clinic day" angle that reached 530; three single-feature reels since then stayed under 80. For Clinic in Action, choose a task with a sharp pain hook (a question doctors argue about), not a back-office routine.
 
-**Buffer reliability:** 3 failures in 8 days ("unknown error" on the 12-12 story; "stuck processing" on the 12-19 reel and story, even after a manual Share now). Check Buffer's Queue each evening around 7:05 PM.
+**Reels watch time:** avg watch 2–4 s of 30 s on every reel (12-26 best at 4.0 s). The first 2 seconds decide reach; open on the outcome, not the setup.
+
+**Buffer reliability:** the 12-19 reel stuck in Buffer, was re-scheduled for 12-20 and posted, then the original also went out on 12-23 (duplicate on the feed; the owner may want to archive one in Instagram). No failures 12-20 to 12-26. Check Buffer's Queue each evening around 7:05 PM.
 
 Note: Buffer shows a post not made by this routine, 6b1442b0b32aba80411c1060 (video story, 2026-12-05 19:07 IST, reach 46). It isn't in log.md.
 
@@ -85,15 +87,15 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-11-28 | reel | Reel: billing & inventory | Dispense once. Stock updates. (avg watch 6.4 s of 30 s; 47 views) | 6b0a4f4170e80ae8f1cd0cd2 | 2026-11-28-dispense-bill-stock | 29 | 4 | 0 | 2 | 1 | — | — |
 | 2026-11-28 | story | Reel teaser | Dispense-bill-stock reel teaser | 6b0a4f442a2e4f66caf87b0a | 2026-11-28-dispense-bill-stock | 29 | 1 | 0 | — | — | — | — |
 | 2026-11-29 | story | This or that (b) | Teething child: Belladonna or Chamomilla? | 6b0b9d976deb644351fffc4e | 2026-11-29-this-or-that-chamomilla | 29 | 0 | 0 | — | — | — | — |
-| 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 27 | 3 | 0 | 0 | 1 | 0 | — |
+| 2026-11-30 | carousel | Practice & Compliance | Dispensing without a shop licence (Schedule K item 24) | 6b0cef9ffdca5b48942d35d4 | 2026-11-30-dispensing-schedule-k-item-24 | 29 | 5 | 0 | 0 | 1 | 0 | — |
 | 2026-11-30 | story | Carousel teaser | Schedule K dispensing teaser | 6b0cefabf3fb62025693de00 | 2026-11-30-dispensing-schedule-k-item-24 | 26 | 0 | 0 | — | — | — | — |
 | 2026-12-01 | story | Product moment (c) | Inventory Alerts: which remedies are running out? | 6b0e4075d9c179bf354c8a1c | 2026-12-01-inventory-alerts | 34 | 1 | 0 | — | — | — | — |
-| 2026-12-02 | carousel | Clinical Reference | Patient vs part modalities (Kent) | 6b0f92945cc14d2c86c05c62 | 2026-12-02-patient-vs-part-modalities | 20 | 4 | 0 | 0 | 0 | 0 | — |
+| 2026-12-02 | carousel | Clinical Reference | Patient vs part modalities (Kent) | 6b0f92945cc14d2c86c05c62 | 2026-12-02-patient-vs-part-modalities | 22 | 6 | 0 | 0 | 0 | 0 | — |
 | 2026-12-02 | story | Carousel teaser | Patient-vs-part modalities teaser | 6b0f9296c64318af526489c4 | 2026-12-02-patient-vs-part-modalities | 38 | 1 | 0 | — | — | — | — |
 | 2026-12-03 | story | Sourced tip (a) | Never ask a yes-or-no question (Organon §87–88) | 6b10e37df0f85dd52c5029ae | 2026-12-03-tip-organon-87 | 39 | 2 | 0 | — | — | — | — |
-| 2026-12-04 | carousel | Clinic in Action | Case-sheet access requests | 6b1235405d26d3b54cfe812c | 2026-12-04-case-sheet-access-requests | 23 | 5 | 0 | 1 | 1 | 0 | — |
+| 2026-12-04 | carousel | Clinic in Action | Case-sheet access requests | 6b1235405d26d3b54cfe812c | 2026-12-04-case-sheet-access-requests | 25 | 7 | 0 | 1 | 1 | 0 | — |
 | 2026-12-04 | story | Carousel teaser | Case-sheet access teaser | 6b1235442171fcbd6b080ab0 | 2026-12-04-case-sheet-access-requests | 35 | 1 | 0 | — | — | — | — |
-| 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. (avg watch 3.3 s of 30 s; 740 views) | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 527 | 12 | 2 | 5 | 8 | — | — |
+| 2026-12-05 | reel | Reel: the clinic day end-to-end | Your whole clinic day. One app. (avg watch 3.3 s of 30 s; 740 views) | 6b138a48440ea314295a9188 | 2026-12-05-clinic-day-one-app | 530 | 14 | 2 | 5 | 8 | — | — |
 | 2026-12-05 | story | Reel teaser | Clinic-day reel teaser | 6b138a4c7dfe7571aa26b243 | 2026-12-05-clinic-day-one-app | 37 | 0 | 0 | — | — | — | — |
 | 2026-12-06 | story | This or that (b) | Very thirsty, only sips: Phosphorus or Arsenicum album? | 6b14d8316f7991d6c50bcded | 2026-12-06-this-or-that-thirst-sips | 39 | 2 | 0 | — | — | — | — |
 | 2026-12-07 | carousel | Practice & Compliance | Cure claims in clinic posts (Drugs and Magic Remedies Act 1954) | 6b162a371a952c2c3847b2ba | 2026-12-07-cure-claims-in-clinic-posts | 20 | 9 | 0 | 1 | 0 | 0 | — |
@@ -104,8 +106,8 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-10 | story | Sourced tip (a) | Organon §90: write what you see, not only what they say | 6b1a1de7daef79825d777019 | 2026-12-10-tip-organon-90 | 38 | 0 | 0 | — | — | — | — |
 | 2026-12-11 | carousel | Clinic in Action | Follow-up pre-read | 6b1b6fe98c76380bddaa18b7 | 2026-12-11-follow-up-pre-read | 14 | 7 | 0 | 0 | 0 | 0 | — |
 | 2026-12-11 | story | Carousel teaser | Follow-up pre-read teaser | 6b1b6feca8083ebd2166fa24 | 2026-12-11-follow-up-pre-read | 35 | 1 | 0 | — | — | — | — |
-| 2026-12-12 | reel | Reel: repertory → rubrics → prescription | Symptoms to prescription. One screen. | 6b1cc4d5e4127730e13cd981 | 2026-12-12-symptoms-to-prescription | 76 | 7 | 0 | 0 | 0 | — | — |
-| 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | 23 (failed on 12-12; posted late on 2026-12-19 20:10 IST after a retry in Buffer) | 0 | 0 | — | — | — | — |
+| 2026-12-12 | reel | Reel: repertory → rubrics → prescription | Symptoms to prescription. One screen. | 6b1cc4d5e4127730e13cd981 | 2026-12-12-symptoms-to-prescription | 79 | 7 | 0 | 0 | 0 | — | — |
+| 2026-12-12 | story | Reel teaser | Symptoms-to-prescription reel teaser | 6b1cc4d96424bceeb2f6aad9 | 2026-12-12-symptoms-to-prescription | 36 | 1 | 0 | — | — | — | — |
 | 2026-12-13 | story | This or that | Antimonium crudum or Chamomilla? | 6b1e12b874fb1334092c830a | 2026-12-13-this-or-that-ant-crud | 44 | 0 | 0 | — | — | — | — |
 | 2026-12-15 (intended 12-14) | carousel | Practice & Compliance | Medical certificate copies (NCH 2022) | 6b20b545de170f7913c8786f | 2026-12-14-medical-certificate-copies | 20 | 7 | 0 | 0 | 0 | 0 | — |
 | 2026-12-15 | story | Carousel teaser | Medical-certificate teaser | 6b20b535f00666398ba4785b | 2026-12-14-medical-certificate-copies | 38 | 2 | 0 | — | — | — | — |
@@ -114,5 +116,7 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-17 | story | Product moment | Scribe AI: Hindi to English case sheet | 6b2358719e2b71323a116db4 | 2026-12-17-scribe-hindi-to-case-sheet | 40 | 1 | 0 | — | — | — | — |
 | 2026-12-18 | carousel | Clinic in Action | Day-end billing close | 6b24aa33c0c7ba1de174576e | 2026-12-18-day-end-billing-close | 14 | 4 | 0 | 0 | 0 | 0 | — |
 | 2026-12-18 | story | Carousel teaser | Day-end billing close teaser | 6b24aa3751188606e60f68f2 | 2026-12-18-day-end-billing-close | 40 | 0 | 0 | — | — | — | — |
+| 2026-12-20 | story | Sourced tip | Organon §84: write their words, not yours | 6b274cf68853afb10b04ec01 | 2026-12-20-tip-organon-84 | 41 | 0 | 0 | — | — | — | — |
+| 2026-12-20 | reel | Reel: Vita autofilling a case sheet | Vita drafts. You approve. (re-schedule; posted 12-20 19:00 IST; 46 views; avg watch 2.9 s of 30 s; the original 6b25fee5 also posted on 12-23, so this reel is on the feed twice) | 6b274d00ba690c34a1196a44 | 2026-12-19-vita-case-sheet-autofill | 36 | 7 | 0 | 0 | 0 | — | — |
 | 2026-12-22 (intended 12-19) | story | Reel teaser | Vita autofill reel teaser (failed on 12-19; sent 2026-12-22 20:37 IST via Share now) | 6b25fedda35e6e409d9b541a | 2026-12-19-vita-case-sheet-autofill | 31 | 1 | 0 | — | — | — | — |
-| 2026-12-23 (intended 12-19) | reel | Reel: Vita autofilling a case sheet | Vita drafts. You approve. (failed on 12-19; sent 2026-12-23 18:21 IST; 25 views; avg watch 2.15 s of 30 s) | 6b25fee5a35e6e409d9b541f | 2026-12-19-vita-case-sheet-autofill | 17 | 1 | 0 | 0 | 0 | — | — |
+| 2026-12-23 (intended 12-19) | reel | Reel: Vita autofilling a case sheet | Vita drafts. You approve. (failed on 12-19; sent 2026-12-23 18:21 IST; 25 views; avg watch 2.15 s of 30 s) | 6b25fee5a35e6e409d9b541f | 2026-12-19-vita-case-sheet-autofill | 20 | 1 | 0 | 0 | 0 | — | — |

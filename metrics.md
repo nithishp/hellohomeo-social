@@ -122,3 +122,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-23 (intended 12-19) | reel | Reel: Vita autofilling a case sheet | Vita drafts. You approve. (failed on 12-19; sent 2026-12-23 18:21 IST; 25 views; avg watch 2.15 s of 30 s) | 6b25fee5a35e6e409d9b541f | 2026-12-19-vita-case-sheet-autofill | 20 | 1 | 0 | 0 | 0 | — | — |
 | 2026-12-21 | carousel | Practice & Compliance | Patient-data breach: 72-hour clock (DPDP Rules 2025) | 6b289efd544619e16059fafa | 2026-12-21-patient-data-breach-72-hours | 14 | 5 | 1 | 0 | 0 | 0 | — |
 | 2026-12-21 | story | Carousel teaser | Patient-data breach teaser | 6b289f011ade8fa540e1fe1a | 2026-12-21-patient-data-breach-72-hours | 39 | 0 | 0 | — | — | — | — |
+| 2026-12-22 | story | This or that | Sepia or Ignatia: indifferent to those she loves best | 6b29efdcb3b57be55d164358 | 2026-12-22-this-or-that-sepia-ignatia | 40 | 1 | 0 | — | — | — | — |

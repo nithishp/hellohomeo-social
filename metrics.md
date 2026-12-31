@@ -125,3 +125,4 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-22 | story | This or that | Sepia or Ignatia: indifferent to those she loves best | 6b29efdcb3b57be55d164358 | 2026-12-22-this-or-that-sepia-ignatia | 40 | 1 | 0 | — | — | — | — |
 | 2026-12-23 | carousel | Clinical Reference | Aconite vs Belladonna in sudden high fever | 6b2b42170e2d6912eccca1a2 | 2026-12-23-aconite-vs-belladonna | 22 | 5 | 0 | 0 | 0 | 0 | — |
 | 2026-12-23 | story | Carousel teaser | Aconite vs Belladonna teaser | 6b2b42190e2d6912eccca1ad | 2026-12-23-aconite-vs-belladonna | 41 | 0 | 0 | — | — | — | — |
+| 2026-12-24 | story | Product moment | Follow-up booking from the consultation | 6b2c92eba67e7d5caa6ad4d6 | 2026-12-24-follow-up-booking | 39 | 1 | 0 | — | — | — | — |

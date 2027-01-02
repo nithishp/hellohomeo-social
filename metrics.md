@@ -128,3 +128,5 @@ Website clicks are measured only by UTM links in Google Analytics. Instagram "pr
 | 2026-12-24 | story | Product moment | Follow-up booking from the consultation | 6b2c92eba67e7d5caa6ad4d6 | 2026-12-24-follow-up-booking | 39 | 1 | 0 | — | — | — | — |
 | 2026-12-25 | carousel | Clinic in Action | Dispensing without mix-ups, 4 checks | 6b2de4dc9150bd720a172521 | 2026-12-25-dispensing-four-checks | 17 | 5 | 0 | 0 | 0 | 0 | — |
 | 2026-12-25 | story | Carousel teaser | Teaser of the dispensing cover | 6b2de4e59150bd720a1725f2 | 2026-12-25-dispensing-four-checks | 36 | 2 | 0 | — | — | — | — |
+| 2026-12-26 | reel | Reel: follow-ups & reminders | Reminders go out on their own. (55 views; avg watch 4.72 s of 30 s; Buffer stats 2027-01-01) | 6b2f3959b240e18b87c6ca8c | 2026-12-26-follow-up-reminders | 38 | 8 | 0 | 1 | 0 | — | — |
+| 2026-12-26 | story | Reel teaser | Follow-up reminders reel teaser (51 views) | 6b2f395e73b72b98a4f2d02a | 2026-12-26-follow-up-reminders | 41 | 1 | 0 | — | — | — | — |

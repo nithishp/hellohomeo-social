@@ -1,0 +1,7 @@
+# Style guide — 2026-W53 "Every stock change, logged." (billing & inventory)
+- Surfaces: ink #070C1F with the faint jade dot grid and ghost panel (parallax 6 px/s and 14 px/s); white UI cards, radius 32, green-tinted shadow + jade ring (design.md tokens).
+- Accent: jade #10B880; deep jade #06805A / #059669 for green text on white; #5FD6AC on dark. Orange (#F97316/#C2410C) and red (#DC2626) only where the app itself uses them: low-stock badge, Low Stock Alert, minus quantities, Out of Stock tile.
+- Type: Inter 800 84 px headlines (−2.5 px), kinetic lines Inter 800 112 px; Poppins 400–700 for UI (24–54 px); captions Poppins 500 42 px.
+- Motion: cards glide up 120 px and snap (quint-out 0.5 s); rows slide and push the list down; chips and the alert pop (back-out 1.4); 7 px/s card drift against 3 px/s headlines; one 1.2% push-in (hook). No screenshot zooms, glitches, blob gradients, logo stings or fades from black.
+- People and places: two Higgsfield documentary clips (Indian homeopathy clinic dispensary: pharmacist counting bottles against a paper register; doctor hangs up her coat and leaves in evening light). No app screens in generated video; nobody is presented as a user.
+- UI: rebuilt live HTML matching the app's own screens and code (Transaction Logs, item Stock Levels, Inventory Reports → Low Stock, Inventory Dashboard tiles). Seeded demo item data (Nux Vomica 200C, DS-729E-006, min 60, reorder 96, 78 ml) from today's live items API. Placeholder phone only.

@@ -1,0 +1,27 @@
+1
+00:00:02,450 --> 00:00:06,300
+The register says ten bottles… the shelf has six.
+
+2
+00:00:07,050 --> 00:00:10,350
+In HelloHomeo, stock comes down as you dispense.
+
+3
+00:00:10,400 --> 00:00:12,700
+And when it runs low, you get an alert.
+
+4
+00:00:12,850 --> 00:00:17,000
+Every change is logged: what moved, why, and who did it.
+
+5
+00:00:17,450 --> 00:00:21,250
+The Low Stock report is your reorder list, with the supplier's number.
+
+6
+00:00:21,450 --> 00:00:24,400
+Shelf and books match. You close on time.
+
+7
+00:00:24,950 --> 00:00:29,500
+HelloHomeo. 30-day free trial. hellohomeo.in
